@@ -1,0 +1,7 @@
+.venv/
+data/embeddings/
+data/graph_store/
+__pycache__/
+.env
+.DS_Store
+*.log

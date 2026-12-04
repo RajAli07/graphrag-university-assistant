@@ -1,0 +1,442 @@
+[
+  {
+    "faculty_id": "GU-FAC-001",
+    "name": "Dr. Ananya Sharma",
+    "department": "Computer Science and Engineering",
+    "designation": "Professor and Head of Department",
+    "specialization": "Machine Learning, Deep Learning, Responsible AI",
+    "courses": ["CSAI304", "CSAI401", "CSAI402", "CSAI502", "CSAI506", "CSAI602"]
+  },
+  {
+    "faculty_id": "GU-FAC-002",
+    "name": "Dr. Rohan Verma",
+    "department": "Computer Science and Engineering",
+    "designation": "Professor",
+    "specialization": "NLP, LLMs, Generative AI",
+    "courses": ["CSAI403", "CSAI501", "CSAI602", "CSAI706", "CSAI707"]
+  },
+  {
+    "faculty_id": "GU-FAC-003",
+    "name": "Dr. Priya Nair",
+    "department": "Computer Science and Engineering",
+    "designation": "Associate Professor",
+    "specialization": "Computer Vision, Multimodal AI, Edge AI",
+    "courses": ["CSAI405", "CSAI504", "CSAI509", "CSAI603", "CSAI510"]
+  },
+  {
+    "faculty_id": "GU-FAC-004",
+    "name": "Dr. Arjun Mehta",
+    "department": "Computer Science and Engineering",
+    "designation": "Associate Professor",
+    "specialization": "Cybersecurity, Cryptography, AI Security",
+    "courses": ["CSAI310", "CSAI410", "CSAI507", "CSAI604"]
+  },
+  {
+    "faculty_id": "GU-FAC-005",
+    "name": "Dr. Kavita Rao",
+    "department": "Computer Science and Engineering",
+    "designation": "Professor",
+    "specialization": "Algorithms, Theory of Computation, Compiler Design",
+    "courses": ["CSAI201", "CSAI301", "CSAI307", "CSAI407"]
+  },
+  {
+    "faculty_id": "GU-FAC-006",
+    "name": "Dr. Vikram Singh",
+    "department": "Computer Science and Engineering",
+    "designation": "Associate Professor",
+    "specialization": "Databases, Data Engineering, Cloud Data Platforms",
+    "courses": ["CSAI205", "CSAI404", "CSAI515", "CSAI503"]
+  },
+  {
+    "faculty_id": "GU-FAC-007",
+    "name": "Dr. Neha Kapoor",
+    "department": "Computer Science and Engineering",
+    "designation": "Assistant Professor",
+    "specialization": "Software Engineering, DevOps, MLOps",
+    "courses": ["CSAI305", "CSAI409", "CSAI505", "CSAI612"]
+  },
+  {
+    "faculty_id": "GU-FAC-008",
+    "name": "Dr. Sameer Khan",
+    "department": "Computer Science and Engineering",
+    "designation": "Assistant Professor",
+    "specialization": "Reinforcement Learning, Robotics, Autonomous Systems",
+    "courses": ["CSAI406", "CSAI508", "CSAI611", "CSAI707"]
+  },
+  {
+    "faculty_id": "GU-FAC-009",
+    "name": "Dr. Meera Iyer",
+    "department": "Mathematics and Computing",
+    "designation": "Associate Professor",
+    "specialization": "Probability, Statistics, Optimization",
+    "courses": ["CSAI206", "CSAI308", "CSAI401", "CSAI502"]
+  },
+  {
+    "faculty_id": "GU-FAC-010",
+    "name": "Dr. Aditya Chauhan",
+    "department": "Electronics and Communication Engineering",
+    "designation": "Assistant Professor",
+    "specialization": "Embedded Systems, IoT, Edge Computing",
+    "courses": ["CSAI204", "CSAI412", "CSAI504", "ECE403", "ECE505"]
+  },
+  {
+    "faculty_id": "GU-FAC-011",
+    "name": "Dr. Ishita Bansal",
+    "department": "Computer Science and Engineering",
+    "designation": "Assistant Professor",
+    "specialization": "HCI, UX Research, Accessible AI",
+    "courses": ["CSAI314", "CSAI506", "CSAI601", "CSAI703"]
+  },
+  {
+    "faculty_id": "GU-FAC-012",
+    "name": "Dr. Rajat Malhotra",
+    "department": "Computer Science and Engineering",
+    "designation": "Professor",
+    "specialization": "Distributed Systems, Blockchain, Cloud Security",
+    "courses": ["CSAI303", "CSAI409", "CSAI410", "CSAI503", "CSAI612"]
+  },
+  {
+    "faculty_id": "GU-FAC-013",
+    "name": "Dr. Sneha Gupta",
+    "department": "Computer Science and Engineering",
+    "designation": "Associate Professor",
+    "specialization": "Data Mining, Recommender Systems, Personalization",
+    "courses": ["CSAI413", "CSAI608", "CSAI607", "CSAI712"]
+  },
+  {
+    "faculty_id": "GU-FAC-014",
+    "name": "Dr. Karan Bhatia",
+    "department": "Computer Science and Engineering",
+    "designation": "Assistant Professor",
+    "specialization": "Full Stack Development, Cloud Applications, API Design",
+    "courses": ["CSAI208", "CSAI311", "CSAI516", "CSAI712"]
+  },
+  {
+    "faculty_id": "GU-FAC-015",
+    "name": "Dr. Ritika Jain",
+    "department": "Computer Science and Engineering",
+    "designation": "Assistant Professor",
+    "specialization": "Information Retrieval, Search Engines, Semantic AI",
+    "courses": ["CSAI411", "CSAI609", "CSAI706"]
+  },
+  {
+    "faculty_id": "GU-FAC-016",
+    "name": "Dr. Aman Tyagi",
+    "department": "Computer Science and Engineering",
+    "designation": "Assistant Professor",
+    "specialization": "Speech Processing, Audio AI, Multimodal Systems",
+    "courses": ["CSAI510", "CSAI509", "CSAI603"]
+  },
+  {
+    "faculty_id": "GU-FAC-017",
+    "name": "Dr. Shalini Pandey",
+    "department": "Computer Science and Engineering",
+    "designation": "Associate Professor",
+    "specialization": "Healthcare AI, Bioinformatics, Medical Imaging",
+    "courses": ["CSAI513", "CSAI610", "CSAI506"]
+  },
+  {
+    "faculty_id": "GU-FAC-018",
+    "name": "Dr. Nikhil Agarwal",
+    "department": "Computer Science and Engineering",
+    "designation": "Assistant Professor",
+    "specialization": "Quantum Computing, Optimization, Algorithms",
+    "courses": ["CSAI308", "CSAI512", "CSAI606"]
+  },
+  {
+    "faculty_id": "GU-FAC-019",
+    "name": "Dr. Pooja Deshmukh",
+    "department": "Computer Science and Engineering",
+    "designation": "Assistant Professor",
+    "specialization": "AR/VR, Spatial Computing, Immersive Media",
+    "courses": ["CSAI511", "CSAI509", "CSAI603"]
+  },
+  {
+    "faculty_id": "GU-FAC-020",
+    "name": "Dr. Saurabh Mishra",
+    "department": "Computer Science and Engineering",
+    "designation": "Professor",
+    "specialization": "Software Architecture, Microservices, Cloud-Native Systems",
+    "courses": ["CSAI305", "CSAI503", "CSAI612", "CSAI708"]
+  },
+  {
+    "faculty_id": "GU-FAC-021",
+    "name": "Dr. Tanya Arora",
+    "department": "Computer Science and Engineering",
+    "designation": "Assistant Professor",
+    "specialization": "Time Series, Business Analytics, Financial AI",
+    "courses": ["CSAI607", "CSAI610", "CSAI404"]
+  },
+  {
+    "faculty_id": "GU-FAC-022",
+    "name": "Dr. Harshit Saxena",
+    "department": "Computer Science and Engineering",
+    "designation": "Assistant Professor",
+    "specialization": "Federated Learning, Privacy-Preserving AI",
+    "courses": ["CSAI605", "CSAI506", "CSAI604"]
+  },
+  {
+    "faculty_id": "GU-FAC-023",
+    "name": "Dr. Divya Sethi",
+    "department": "Computer Science and Engineering",
+    "designation": "Associate Professor",
+    "specialization": "AutoML, Model Optimization, Efficient Deep Learning",
+    "courses": ["CSAI606", "CSAI708", "CSAI502"]
+  },
+  {
+    "faculty_id": "GU-FAC-024",
+    "name": "Dr. Manish Dubey",
+    "department": "Computer Science and Engineering",
+    "designation": "Professor",
+    "specialization": "AI Infrastructure, Distributed Training, Model Serving",
+    "courses": ["CSAI612", "CSAI708", "CSAI706", "CSAI712"]
+  },
+  {
+    "faculty_id": "GU-FAC-025",
+    "name": "Dr. Ritu Chauhan",
+    "department": "Computer Science and Engineering",
+    "designation": "Assistant Professor",
+    "specialization": "AI Governance, Compliance, Risk Management",
+    "courses": ["CSAI601", "CSAI709", "CSAI506"]
+  },
+  {
+    "faculty_id": "GU-FAC-026",
+    "name": "Dr. Yashvardhan Rao",
+    "department": "Computer Science and Engineering",
+    "designation": "Assistant Professor",
+    "specialization": "AI Product Management, Product Discovery",
+    "courses": ["CSAI704", "CSAI705", "CSAI505"]
+  },
+  {
+    "faculty_id": "GU-FAC-027",
+    "name": "Dr. Aparna Menon",
+    "department": "Computer Science and Engineering",
+    "designation": "Associate Professor",
+    "specialization": "AI for Social Good, Sustainable Development",
+    "courses": ["CSAI709", "CSAI601", "CSAI506"]
+  },
+  {
+    "faculty_id": "GU-FAC-028",
+    "name": "Dr. Rohit Bansal",
+    "department": "Computer Science and Engineering",
+    "designation": "Assistant Professor",
+    "specialization": "Software Testing, Quality Assurance, Test Automation",
+    "courses": ["CSAI313", "CSAI410", "CSAI505"]
+  },
+  {
+    "faculty_id": "GU-FAC-029",
+    "name": "Dr. Anjali Rathi",
+    "department": "Computer Science and Engineering",
+    "designation": "Assistant Professor",
+    "specialization": "Data Visualization, Business Intelligence, Analytics",
+    "courses": ["CSAI209", "CSAI312", "CSAI404"]
+  },
+  {
+    "faculty_id": "GU-FAC-030",
+    "name": "Dr. Gaurav Joshi",
+    "department": "Computer Science and Engineering",
+    "designation": "Associate Professor",
+    "specialization": "Operating Systems, Systems Programming, Cloud Infrastructure",
+    "courses": ["CSAI302", "CSAI309", "CSAI409", "CSAI503"]
+  },
+  {
+    "faculty_id": "GU-FAC-031",
+    "name": "Dr. Shreya Kulkarni",
+    "department": "Computer Science and Engineering",
+    "designation": "Assistant Professor",
+    "specialization": "Knowledge Graphs, Semantic Web, Graph Neural Networks",
+    "courses": ["CSAI609", "CSAI515", "CSAI501"]
+  },
+  {
+    "faculty_id": "GU-FAC-032",
+    "name": "Dr. Mohit Rana",
+    "department": "Computer Science and Engineering",
+    "designation": "Assistant Professor",
+    "specialization": "Mobile Computing, Wireless Networks, Network Security",
+    "courses": ["CSAI303", "CSAI414", "CSAI507"]
+  },
+  {
+    "faculty_id": "GU-FAC-033",
+    "name": "Dr. Sakshi Bhardwaj",
+    "department": "Computer Science and Engineering",
+    "designation": "Assistant Professor",
+    "specialization": "Digital Image Processing, Computer Vision, Medical Imaging",
+    "courses": ["CSAI514", "CSAI405", "CSAI610"]
+  },
+  {
+    "faculty_id": "GU-FAC-034",
+    "name": "Dr. Prateek Sharma",
+    "department": "Computer Science and Engineering",
+    "designation": "Associate Professor",
+    "specialization": "Autonomous Agents, Multi-Agent Systems, Generative AI",
+    "courses": ["CSAI707", "CSAI706", "CSAI501"]
+  },
+  {
+    "faculty_id": "GU-FAC-035",
+    "name": "Dr. Nidhi Verma",
+    "department": "Computer Science and Engineering",
+    "designation": "Assistant Professor",
+    "specialization": "Research Methodology, Technical Writing, Research Ethics",
+    "courses": ["CSAI315", "CSAI617", "CSAI714"]
+  },
+  {
+    "faculty_id": "GU-FAC-036",
+    "name": "Dr. Abhinav Srivastava",
+    "department": "Computer Science and Engineering",
+    "designation": "Professor",
+    "specialization": "AI Entrepreneurship, Innovation, Technology Commercialization",
+    "courses": ["CSAI705", "CSAI704", "CSAI710"]
+  },
+  {
+    "faculty_id": "GU-FAC-037",
+    "name": "Dr. Kritika Malhotra",
+    "department": "General Studies",
+    "designation": "Assistant Professor",
+    "specialization": "Career Development, Employability, Communication",
+    "courses": ["CSAI107", "CSAI703", "CSAI315"]
+  },
+  {
+    "faculty_id": "GU-FAC-038",
+    "name": "Dr. Rakesh Kumar",
+    "department": "Mechanical Engineering",
+    "designation": "Professor",
+    "specialization": "Thermal Engineering, CFD, Energy Systems",
+    "courses": ["ME102", "ME204", "ME501", "ME504"]
+  },
+  {
+    "faculty_id": "GU-FAC-039",
+    "name": "Dr. Sunita Verma",
+    "department": "Civil Engineering",
+    "designation": "Associate Professor",
+    "specialization": "Structural Engineering, Earthquake Design, BIM",
+    "courses": ["CE202", "CE301", "CE403", "CE404"]
+  },
+  {
+    "faculty_id": "GU-FAC-040",
+    "name": "Dr. Ramesh Chandra",
+    "department": "Electrical and Electronics Engineering",
+    "designation": "Professor",
+    "specialization": "Power Systems, Smart Grid, Renewable Energy",
+    "courses": ["EE101", "EE302", "EE303", "EE401", "EE404"]
+  },
+  {
+    "faculty_id": "GU-FAC-041",
+    "name": "Dr. Suresh Prasad",
+    "department": "Electronics and Communication Engineering",
+    "designation": "Professor",
+    "specialization": "Communication Systems, 5G, Signal Processing",
+    "courses": ["ECE201", "ECE301", "ECE401", "ECE402", "ECE503"]
+  },
+  {
+    "faculty_id": "GU-FAC-042",
+    "name": "Dr. Anjali Desai",
+    "department": "Law",
+    "designation": "Professor",
+    "specialization": "Constitutional Law, Cyber Law, Technology Regulation",
+    "courses": ["LAW101", "LAW302", "LAW404", "LAW501"]
+  },
+  {
+    "faculty_id": "GU-FAC-043",
+    "name": "Dr. Sanjay Gupta",
+    "department": "Law",
+    "designation": "Associate Professor",
+    "specialization": "Corporate Law, IPR, Taxation",
+    "courses": ["LAW102", "LAW301", "LAW303", "LAW402"]
+  },
+  {
+    "faculty_id": "GU-FAC-044",
+    "name": "Dr. Meenakshi Sharma",
+    "department": "Management",
+    "designation": "Professor",
+    "specialization": "Marketing, Digital Marketing, Consumer Behaviour",
+    "courses": ["MGT101", "MGT201", "MGT402", "MGT501"]
+  },
+  {
+    "faculty_id": "GU-FAC-045",
+    "name": "Dr. Rajeev Ranjan",
+    "department": "Management",
+    "designation": "Associate Professor",
+    "specialization": "Finance, Investment, Risk Management",
+    "courses": ["MGT102", "MGT302", "MGT502", "MGT503"]
+  },
+  {
+    "faculty_id": "GU-FAC-046",
+    "name": "Dr. Preeti Singh",
+    "department": "Management",
+    "designation": "Assistant Professor",
+    "specialization": "HR, Organizational Behaviour, Talent Management",
+    "courses": ["MGT202", "MGT301", "MGT405"]
+  },
+  {
+    "faculty_id": "GU-FAC-047",
+    "name": "Dr. Vikas Yadav",
+    "department": "Pharmacy",
+    "designation": "Professor",
+    "specialization": "Pharmacology, Clinical Pharmacy, Drug Discovery",
+    "courses": ["PHA201", "PHA301", "PHA401", "PHA403"]
+  },
+  {
+    "faculty_id": "GU-FAC-048",
+    "name": "Dr. Shalini Rao",
+    "department": "Pharmacy",
+    "designation": "Associate Professor",
+    "specialization": "Pharmaceutics, Drug Delivery, Formulation",
+    "courses": ["PHA102", "PHA202", "PHA402", "PHA501"]
+  },
+  {
+    "faculty_id": "GU-FAC-049",
+    "name": "Ar. Rahul Mehta",
+    "department": "Architecture and Design",
+    "designation": "Associate Professor",
+    "specialization": "Sustainable Architecture, Urban Design, BIM",
+    "courses": ["ARCH101", "ARCH201", "ARCH303", "ARCH402", "ARCH403"]
+  },
+  {
+    "faculty_id": "GU-FAC-050",
+    "name": "Prof. Ananya Kapoor",
+    "department": "Design",
+    "designation": "Assistant Professor",
+    "specialization": "UX, Interaction Design, Generative Design",
+    "courses": ["DES101", "DES201", "DES301", "DES401", "DES402"]
+  },
+  {
+    "faculty_id": "GU-FAC-051",
+    "name": "Dr. Ritu Malhotra",
+    "department": "Journalism and Mass Communication",
+    "designation": "Associate Professor",
+    "specialization": "Digital Media, Data Journalism, Media Ethics",
+    "courses": ["JMC101", "JMC201", "JMC302", "JMC402"]
+  },
+  {
+    "faculty_id": "GU-FAC-052",
+    "name": "Dr. Amit Kumar",
+    "department": "Hospitality Management",
+    "designation": "Professor",
+    "specialization": "Hospitality Operations, Revenue Management, Tourism",
+    "courses": ["HM101", "HM201", "HM301", "HM402"]
+  },
+  {
+    "faculty_id": "GU-FAC-053",
+    "name": "Dr. Shalini Bhatt",
+    "department": "Biotechnology",
+    "designation": "Associate Professor",
+    "specialization": "Genetic Engineering, Bioinformatics, Synthetic Biology",
+    "courses": ["BT101", "BT201", "BT202", "BT302", "BT401"]
+  },
+  {
+    "faculty_id": "GU-FAC-054",
+    "name": "Dr. Arvind Tiwari",
+    "department": "Forensic Science",
+    "designation": "Professor",
+    "specialization": "Digital Forensics, Cybercrime, AI in Forensics",
+    "courses": ["FS101", "FS202", "FS302", "FS401"]
+  },
+  {
+    "faculty_id": "GU-FAC-055",
+    "name": "Dr. Sunita Rao",
+    "department": "Liberal Arts",
+    "designation": "Associate Professor",
+    "specialization": "AI Ethics, Philosophy of Technology, Digital Humanities",
+    "courses": ["LA101", "LA301", "LA401", "LA402"]
+  }
+]
