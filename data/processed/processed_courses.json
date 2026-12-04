@@ -1,0 +1,2585 @@
+[
+    {
+        "course_code":"CSAI101",
+        "course_title":"Programming Fundamentals with Python",
+        "department":"Computer Science and Engineering",
+        "semester":1,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Introduces programming logic, Python syntax, control structures, functions, data structures, file handling, and problem-solving using Python."
+    },
+    {
+        "course_code":"CSAI102",
+        "course_title":"Engineering Mathematics I",
+        "department":"Mathematics and Computing",
+        "semester":1,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers calculus, linear algebra, differential equations, and mathematical modelling for engineering applications."
+    },
+    {
+        "course_code":"CSAI103",
+        "course_title":"Physics for Engineers",
+        "department":"Applied Sciences",
+        "semester":1,
+        "credits":3,
+        "prerequisites":null,
+        "description":"Covers mechanics, waves, optics, electromagnetism, and modern physics with engineering applications."
+    },
+    {
+        "course_code":"CSAI104",
+        "course_title":"Basic Electrical and Electronics Engineering",
+        "department":"Electrical and Electronics Engineering",
+        "semester":1,
+        "credits":3,
+        "prerequisites":null,
+        "description":"Introduces electrical circuits, network theorems, transformers, machines, semiconductor devices, and basic electronics."
+    },
+    {
+        "course_code":"CSAI105",
+        "course_title":"Engineering Graphics and Design",
+        "department":"Mechanical Engineering",
+        "semester":1,
+        "credits":3,
+        "prerequisites":null,
+        "description":"Covers engineering drawing, projection, CAD modelling, dimensioning, and design documentation."
+    },
+    {
+        "course_code":"CSAI106",
+        "course_title":"Environmental Science and Sustainability",
+        "department":"General Studies",
+        "semester":1,
+        "credits":2,
+        "prerequisites":null,
+        "description":"Covers ecosystems, pollution, climate change, resource management, and sustainable engineering practices."
+    },
+    {
+        "course_code":"CSAI107",
+        "course_title":"Communication Skills",
+        "department":"General Studies",
+        "semester":1,
+        "credits":2,
+        "prerequisites":null,
+        "description":"Develops technical writing, presentation, interpersonal communication, and professional etiquette."
+    },
+    {
+        "course_code":"CSAI108",
+        "course_title":"Introduction to Artificial Intelligence",
+        "department":"Computer Science and Engineering",
+        "semester":1,
+        "credits":2,
+        "prerequisites":null,
+        "description":"Provides an overview of AI concepts, applications, ethics, machine learning, and future career pathways."
+    },
+    {
+        "course_code":"CSAI201",
+        "course_title":"Data Structures and Algorithms",
+        "department":"Computer Science and Engineering",
+        "semester":2,
+        "credits":4,
+        "prerequisites":"CSAI101",
+        "description":"Covers arrays, linked lists, stacks, queues, trees, graphs, sorting, searching, and algorithmic complexity."
+    },
+    {
+        "course_code":"CSAI202",
+        "course_title":"Discrete Mathematics",
+        "department":"Mathematics and Computing",
+        "semester":2,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers logic, sets, relations, functions, combinatorics, graph theory, and Boolean algebra."
+    },
+    {
+        "course_code":"CSAI203",
+        "course_title":"Object-Oriented Programming with Java",
+        "department":"Computer Science and Engineering",
+        "semester":2,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers classes, objects, inheritance, polymorphism, interfaces, exception handling, collections, and file I\/O in Java."
+    },
+    {
+        "course_code":"CSAI204",
+        "course_title":"Digital Logic Design",
+        "department":"Electronics and Communication Engineering",
+        "semester":2,
+        "credits":3,
+        "prerequisites":null,
+        "description":"Covers number systems, logic gates, combinational circuits, sequential circuits, flip-flops, and finite state machines."
+    },
+    {
+        "course_code":"CSAI205",
+        "course_title":"Database Management Systems",
+        "department":"Computer Science and Engineering",
+        "semester":2,
+        "credits":4,
+        "prerequisites":"CSAI201",
+        "description":"Covers ER modelling, relational algebra, SQL, normalization, indexing, transactions, and NoSQL fundamentals."
+    },
+    {
+        "course_code":"CSAI206",
+        "course_title":"Probability and Statistics",
+        "department":"Mathematics and Computing",
+        "semester":2,
+        "credits":3,
+        "prerequisites":null,
+        "description":"Covers probability theory, random variables, distributions, hypothesis testing, regression, and statistical inference."
+    },
+    {
+        "course_code":"CSAI207",
+        "course_title":"Engineering Economics",
+        "department":"General Studies",
+        "semester":2,
+        "credits":2,
+        "prerequisites":null,
+        "description":"Covers cost analysis, time value of money, project evaluation, break-even analysis, and engineering decision-making."
+    },
+    {
+        "course_code":"CSAI208",
+        "course_title":"Web Technologies",
+        "department":"Computer Science and Engineering",
+        "semester":2,
+        "credits":3,
+        "prerequisites":null,
+        "description":"Introduces HTML, CSS, JavaScript, DOM, responsive design, and client-server web application development."
+    },
+    {
+        "course_code":"CSAI209",
+        "course_title":"Data Visualization",
+        "department":"Computer Science and Engineering",
+        "semester":2,
+        "credits":2,
+        "prerequisites":"CSAI101",
+        "description":"Covers data cleaning, exploratory analysis, charts, dashboards, and storytelling with data using Python libraries."
+    },
+    {
+        "course_code":"CSAI210",
+        "course_title":"Version Control and Git",
+        "department":"Computer Science and Engineering",
+        "semester":2,
+        "credits":1,
+        "prerequisites":null,
+        "description":"Covers Git basics, branching, merging, pull requests, GitHub workflows, and collaborative development."
+    },
+    {
+        "course_code":"CSAI301",
+        "course_title":"Design and Analysis of Algorithms",
+        "department":"Computer Science and Engineering",
+        "semester":3,
+        "credits":4,
+        "prerequisites":"CSAI201",
+        "description":"Covers asymptotic analysis, divide and conquer, greedy algorithms, dynamic programming, graph algorithms, and NP-completeness."
+    },
+    {
+        "course_code":"CSAI302",
+        "course_title":"Operating Systems",
+        "department":"Computer Science and Engineering",
+        "semester":3,
+        "credits":4,
+        "prerequisites":"CSAI204",
+        "description":"Covers processes, threads, scheduling, synchronization, deadlocks, memory management, and file systems."
+    },
+    {
+        "course_code":"CSAI303",
+        "course_title":"Computer Networks",
+        "department":"Computer Science and Engineering",
+        "semester":3,
+        "credits":4,
+        "prerequisites":"CSAI204",
+        "description":"Covers OSI and TCP\/IP models, IP addressing, routing, transport protocols, sockets, and network security."
+    },
+    {
+        "course_code":"CSAI304",
+        "course_title":"Artificial Intelligence Fundamentals",
+        "department":"Computer Science and Engineering",
+        "semester":3,
+        "credits":4,
+        "prerequisites":"CSAI206",
+        "description":"Covers intelligent agents, search, knowledge representation, logic, planning, uncertainty, and expert systems."
+    },
+    {
+        "course_code":"CSAI305",
+        "course_title":"Software Engineering",
+        "department":"Computer Science and Engineering",
+        "semester":3,
+        "credits":3,
+        "prerequisites":null,
+        "description":"Covers software lifecycle, requirements, UML, architecture, testing, agile, Scrum, and DevOps basics."
+    },
+    {
+        "course_code":"CSAI306",
+        "course_title":"Computer Organization and Architecture",
+        "department":"Computer Science and Engineering",
+        "semester":3,
+        "credits":3,
+        "prerequisites":"CSAI204",
+        "description":"Covers instruction sets, ALU, pipelining, cache, virtual memory, and processor performance."
+    },
+    {
+        "course_code":"CSAI307",
+        "course_title":"Theory of Computation",
+        "department":"Computer Science and Engineering",
+        "semester":3,
+        "credits":3,
+        "prerequisites":"CSAI301",
+        "description":"Covers automata, regular languages, context-free grammars, Turing machines, decidability, and complexity."
+    },
+    {
+        "course_code":"CSAI308",
+        "course_title":"Linear Algebra for Machine Learning",
+        "department":"Mathematics and Computing",
+        "semester":3,
+        "credits":3,
+        "prerequisites":null,
+        "description":"Covers vectors, matrices, eigenvalues, decompositions, orthogonality, and ML applications."
+    },
+    {
+        "course_code":"CSAI309",
+        "course_title":"Cloud Computing Fundamentals",
+        "department":"Computer Science and Engineering",
+        "semester":3,
+        "credits":3,
+        "prerequisites":null,
+        "description":"Covers virtualization, cloud models, containers, storage, compute, identity, and scalability."
+    },
+    {
+        "course_code":"CSAI310",
+        "course_title":"Cybersecurity Fundamentals",
+        "department":"Computer Science and Engineering",
+        "semester":3,
+        "credits":3,
+        "prerequisites":null,
+        "description":"Covers CIA triad, cryptography, authentication, network attacks, secure coding, and incident response."
+    },
+    {
+        "course_code":"CSAI311",
+        "course_title":"Mobile Application Development",
+        "department":"Computer Science and Engineering",
+        "semester":3,
+        "credits":3,
+        "prerequisites":"CSAI203",
+        "description":"Covers mobile UI, state management, REST APIs, local storage, authentication, and app deployment."
+    },
+    {
+        "course_code":"CSAI312",
+        "course_title":"Data Warehousing and BI",
+        "department":"Computer Science and Engineering",
+        "semester":3,
+        "credits":3,
+        "prerequisites":"CSAI205",
+        "description":"Covers data warehouse architecture, dimensional modelling, ETL, OLAP, and BI dashboards."
+    },
+    {
+        "course_code":"CSAI313",
+        "course_title":"Software Testing",
+        "department":"Computer Science and Engineering",
+        "semester":3,
+        "credits":3,
+        "prerequisites":"CSAI305",
+        "description":"Covers unit, integration, system, regression, performance, and security testing with automation."
+    },
+    {
+        "course_code":"CSAI314",
+        "course_title":"UI\/UX Design",
+        "department":"Computer Science and Engineering",
+        "semester":3,
+        "credits":2,
+        "prerequisites":null,
+        "description":"Covers user research, wireframing, prototyping, usability, accessibility, and interaction design."
+    },
+    {
+        "course_code":"CSAI315",
+        "course_title":"Research Methodology",
+        "department":"General Studies",
+        "semester":3,
+        "credits":2,
+        "prerequisites":null,
+        "description":"Covers research design, literature review, data collection, analysis, and technical writing."
+    },
+    {
+        "course_code":"CSAI316",
+        "course_title":"Mini Project I",
+        "department":"Computer Science and Engineering",
+        "semester":3,
+        "credits":2,
+        "prerequisites":"CSAI210",
+        "description":"Requires students to build a small-scale software or data application under faculty guidance."
+    },
+    {
+        "course_code":"CSAI401",
+        "course_title":"Machine Learning",
+        "department":"Computer Science and Engineering",
+        "semester":4,
+        "credits":4,
+        "prerequisites":"CSAI301;CSAI304",
+        "description":"Covers regression, classification, clustering, SVM, decision trees, random forests, model evaluation, and scikit-learn."
+    },
+    {
+        "course_code":"CSAI402",
+        "course_title":"Deep Learning",
+        "department":"Computer Science and Engineering",
+        "semester":4,
+        "credits":4,
+        "prerequisites":"CSAI401;CSAI308",
+        "description":"Covers neural networks, backpropagation, CNNs, RNNs, optimization, regularization, and transfer learning."
+    },
+    {
+        "course_code":"CSAI403",
+        "course_title":"Natural Language Processing",
+        "department":"Computer Science and Engineering",
+        "semester":4,
+        "credits":4,
+        "prerequisites":"CSAI304;CSAI401",
+        "description":"Covers tokenization, embeddings, sequence models, transformers, text classification, and sentiment analysis."
+    },
+    {
+        "course_code":"CSAI404",
+        "course_title":"Data Science and Big Data Analytics",
+        "department":"Computer Science and Engineering",
+        "semester":4,
+        "credits":4,
+        "prerequisites":"CSAI205;CSAI401",
+        "description":"Covers data wrangling, EDA, feature engineering, Spark, pipelines, and scalable analytics."
+    },
+    {
+        "course_code":"CSAI405",
+        "course_title":"Computer Vision",
+        "department":"Computer Science and Engineering",
+        "semester":4,
+        "credits":3,
+        "prerequisites":"CSAI402",
+        "description":"Covers image processing, feature extraction, object detection, segmentation, and deep-learning vision systems."
+    },
+    {
+        "course_code":"CSAI406",
+        "course_title":"Reinforcement Learning",
+        "department":"Computer Science and Engineering",
+        "semester":4,
+        "credits":3,
+        "prerequisites":"CSAI402",
+        "description":"Covers MDPs, Q-learning, policy gradients, actor-critic methods, and applications in robotics and games."
+    },
+    {
+        "course_code":"CSAI407",
+        "course_title":"Compiler Design",
+        "department":"Computer Science and Engineering",
+        "semester":4,
+        "credits":3,
+        "prerequisites":"CSAI307",
+        "description":"Covers lexical analysis, parsing, semantic analysis, intermediate code, optimization, and code generation."
+    },
+    {
+        "course_code":"CSAI408",
+        "course_title":"Advanced Computer Networks",
+        "department":"Computer Science and Engineering",
+        "semester":4,
+        "credits":3,
+        "prerequisites":"CSAI303",
+        "description":"Covers SDN, NFV, routing protocols, QoS, network security, and cloud networking."
+    },
+    {
+        "course_code":"CSAI409",
+        "course_title":"Cloud Computing and DevOps",
+        "department":"Computer Science and Engineering",
+        "semester":4,
+        "credits":3,
+        "prerequisites":"CSAI309;CSAI313",
+        "description":"Covers Docker, Kubernetes, CI\/CD, IaC, monitoring, and cloud-native deployment."
+    },
+    {
+        "course_code":"CSAI410",
+        "course_title":"Blockchain and Decentralized Applications",
+        "department":"Computer Science and Engineering",
+        "semester":4,
+        "credits":3,
+        "prerequisites":"CSAI310",
+        "description":"Covers cryptography, consensus, smart contracts, Ethereum, Hyperledger, and blockchain security."
+    },
+    {
+        "course_code":"CSAI411",
+        "course_title":"Information Retrieval",
+        "department":"Computer Science and Engineering",
+        "semester":4,
+        "credits":3,
+        "prerequisites":"CSAI403",
+        "description":"Covers indexing, ranking, TF-IDF, BM25, web crawling, semantic search, and vector retrieval."
+    },
+    {
+        "course_code":"CSAI412",
+        "course_title":"Embedded Systems and IoT",
+        "department":"Electronics and Communication Engineering",
+        "semester":4,
+        "credits":3,
+        "prerequisites":"CSAI204",
+        "description":"Covers microcontrollers, sensors, IoT protocols, embedded C, and connected-device programming."
+    },
+    {
+        "course_code":"CSAI413",
+        "course_title":"Data Mining",
+        "department":"Computer Science and Engineering",
+        "semester":4,
+        "credits":3,
+        "prerequisites":"CSAI401",
+        "description":"Covers association rules, clustering, classification, anomaly detection, and knowledge discovery."
+    },
+    {
+        "course_code":"CSAI414",
+        "course_title":"Mobile Computing",
+        "department":"Computer Science and Engineering",
+        "semester":4,
+        "credits":3,
+        "prerequisites":"CSAI303",
+        "description":"Covers wireless networks, mobile IP, cellular systems, Wi-Fi, Bluetooth, and mobile security."
+    },
+    {
+        "course_code":"CSAI415",
+        "course_title":"Mini Project II",
+        "department":"Computer Science and Engineering",
+        "semester":4,
+        "credits":2,
+        "prerequisites":"CSAI316",
+        "description":"Requires students to build an advanced software, data, or AI prototype with documentation and testing."
+    },
+    {
+        "course_code":"CSAI501",
+        "course_title":"Generative AI and Prompt Engineering",
+        "department":"Computer Science and Engineering",
+        "semester":5,
+        "credits":4,
+        "prerequisites":"CSAI402;CSAI403",
+        "description":"Covers transformers, LLMs, prompt design, RAG, vector databases, fine-tuning, evaluation, and responsible deployment."
+    },
+    {
+        "course_code":"CSAI502",
+        "course_title":"Advanced Machine Learning",
+        "department":"Computer Science and Engineering",
+        "semester":5,
+        "credits":4,
+        "prerequisites":"CSAI401;CSAI406",
+        "description":"Covers kernel methods, Bayesian learning, ensembles, AutoML, causal inference, and multimodal learning."
+    },
+    {
+        "course_code":"CSAI503",
+        "course_title":"Distributed Systems",
+        "department":"Computer Science and Engineering",
+        "semester":5,
+        "credits":3,
+        "prerequisites":"CSAI409;CSAI404",
+        "description":"Covers distributed architectures, consensus, replication, microservices, and fault-tolerant systems."
+    },
+    {
+        "course_code":"CSAI504",
+        "course_title":"Edge AI and IoT",
+        "department":"Computer Science and Engineering",
+        "semester":5,
+        "credits":3,
+        "prerequisites":"CSAI412;CSAI402",
+        "description":"Covers edge computing, TinyML, model optimization, real-time inference, and secure IoT."
+    },
+    {
+        "course_code":"CSAI505",
+        "course_title":"MLOps",
+        "department":"Computer Science and Engineering",
+        "semester":5,
+        "credits":3,
+        "prerequisites":"CSAI409;CSAI501",
+        "description":"Covers ML lifecycle, experiment tracking, model versioning, monitoring, drift detection, and deployment."
+    },
+    {
+        "course_code":"CSAI506",
+        "course_title":"Explainable AI",
+        "department":"Computer Science and Engineering",
+        "semester":5,
+        "credits":3,
+        "prerequisites":"CSAI402;CSAI501",
+        "description":"Covers interpretability, fairness, bias mitigation, privacy-preserving ML, and AI governance."
+    },
+    {
+        "course_code":"CSAI507",
+        "course_title":"Advanced Cybersecurity",
+        "department":"Computer Science and Engineering",
+        "semester":5,
+        "credits":3,
+        "prerequisites":"CSAI310;CSAI402",
+        "description":"Covers penetration testing, malware analysis, threat intelligence, adversarial ML, and AI security."
+    },
+    {
+        "course_code":"CSAI508",
+        "course_title":"Robotics and Autonomous Systems",
+        "department":"Computer Science and Engineering",
+        "semester":5,
+        "credits":3,
+        "prerequisites":"CSAI406;CSAI504",
+        "description":"Covers kinematics, perception, path planning, SLAM, control, and autonomous navigation."
+    },
+    {
+        "course_code":"CSAI509",
+        "course_title":"Multimodal AI",
+        "department":"Computer Science and Engineering",
+        "semester":5,
+        "credits":3,
+        "prerequisites":"CSAI501;CSAI405",
+        "description":"Covers vision-language models, speech recognition, multimodal retrieval, and generative multimodal systems."
+    },
+    {
+        "course_code":"CSAI510",
+        "course_title":"Speech and Audio Processing",
+        "department":"Computer Science and Engineering",
+        "semester":5,
+        "credits":3,
+        "prerequisites":"CSAI403",
+        "description":"Covers speech signals, ASR, TTS, speaker identification, and audio-event detection."
+    },
+    {
+        "course_code":"CSAI511",
+        "course_title":"Augmented and Virtual Reality",
+        "department":"Computer Science and Engineering",
+        "semester":5,
+        "credits":3,
+        "prerequisites":"CSAI405",
+        "description":"Covers AR\/VR hardware, 3D graphics, tracking, interaction design, and immersive applications."
+    },
+    {
+        "course_code":"CSAI512",
+        "course_title":"Quantum Computing",
+        "department":"Computer Science and Engineering",
+        "semester":5,
+        "credits":3,
+        "prerequisites":"CSAI308",
+        "description":"Covers qubits, quantum gates, superposition, entanglement, and quantum algorithms."
+    },
+    {
+        "course_code":"CSAI513",
+        "course_title":"AI for Healthcare",
+        "department":"Computer Science and Engineering",
+        "semester":5,
+        "credits":3,
+        "prerequisites":"CSAI401",
+        "description":"Covers medical imaging, EHR analytics, clinical prediction, and ethical AI in healthcare."
+    },
+    {
+        "course_code":"CSAI514",
+        "course_title":"Digital Image Processing",
+        "department":"Computer Science and Engineering",
+        "semester":5,
+        "credits":3,
+        "prerequisites":"CSAI405",
+        "description":"Covers enhancement, filtering, transforms, segmentation, and image-analysis algorithms."
+    },
+    {
+        "course_code":"CSAI515",
+        "course_title":"Data Engineering",
+        "department":"Computer Science and Engineering",
+        "semester":5,
+        "credits":3,
+        "prerequisites":"CSAI404;CSAI404",
+        "description":"Covers ETL\/ELT, data lakes, lakehouses, Kafka, Spark streaming, and data quality."
+    },
+    {
+        "course_code":"CSAI516",
+        "course_title":"Full Stack Development",
+        "department":"Computer Science and Engineering",
+        "semester":5,
+        "credits":3,
+        "prerequisites":"CSAI208;CSAI205",
+        "description":"Covers frontend frameworks, backend APIs, authentication, databases, and deployment."
+    },
+    {
+        "course_code":"CSAI517",
+        "course_title":"Generative AI Laboratory",
+        "department":"Computer Science and Engineering",
+        "semester":5,
+        "credits":1,
+        "prerequisites":"CSAI501",
+        "description":"Provides hands-on LLM APIs, RAG, vector databases, fine-tuning, and responsible AI deployment."
+    },
+    {
+        "course_code":"CSAI518",
+        "course_title":"Computer Vision Laboratory",
+        "department":"Computer Science and Engineering",
+        "semester":5,
+        "credits":1,
+        "prerequisites":"CSAI405",
+        "description":"Provides practical object detection, segmentation, and vision-model deployment."
+    },
+    {
+        "course_code":"CSAI519",
+        "course_title":"Reinforcement Learning Laboratory",
+        "department":"Computer Science and Engineering",
+        "semester":5,
+        "credits":1,
+        "prerequisites":"CSAI406",
+        "description":"Provides hands-on Q-learning, policy gradients, and simulation-based agents."
+    },
+    {
+        "course_code":"CSAI520",
+        "course_title":"MLOps Laboratory",
+        "department":"Computer Science and Engineering",
+        "semester":5,
+        "credits":1,
+        "prerequisites":"CSAI505",
+        "description":"Provides hands-on experiment tracking, CI\/CD for ML, monitoring, and deployment."
+    },
+    {
+        "course_code":"CSAI601",
+        "course_title":"AI Ethics and Governance",
+        "department":"Computer Science and Engineering",
+        "semester":6,
+        "credits":3,
+        "prerequisites":"CSAI506",
+        "description":"Covers AI regulation, accountability, privacy, fairness, transparency, and governance frameworks."
+    },
+    {
+        "course_code":"CSAI602",
+        "course_title":"Advanced NLP",
+        "department":"Computer Science and Engineering",
+        "semester":6,
+        "credits":3,
+        "prerequisites":"CSAI501",
+        "description":"Covers transformers, attention, fine-tuning, instruction tuning, multilingual NLP, and LLM alignment."
+    },
+    {
+        "course_code":"CSAI603",
+        "course_title":"Advanced Computer Vision",
+        "department":"Computer Science and Engineering",
+        "semester":6,
+        "credits":3,
+        "prerequisites":"CSAI509",
+        "description":"Covers vision transformers, detection, segmentation, video understanding, and generative vision."
+    },
+    {
+        "course_code":"CSAI604",
+        "course_title":"AI Security",
+        "department":"Computer Science and Engineering",
+        "semester":6,
+        "credits":3,
+        "prerequisites":"CSAI507",
+        "description":"Covers adversarial attacks, data poisoning, model inversion, prompt injection, and secure inference."
+    },
+    {
+        "course_code":"CSAI605",
+        "course_title":"Federated Learning",
+        "department":"Computer Science and Engineering",
+        "semester":6,
+        "credits":3,
+        "prerequisites":"CSAI502;CSAI506",
+        "description":"Covers federated learning, differential privacy, secure aggregation, and decentralized training."
+    },
+    {
+        "course_code":"CSAI606",
+        "course_title":"AutoML and Model Optimization",
+        "department":"Computer Science and Engineering",
+        "semester":6,
+        "credits":3,
+        "prerequisites":"CSAI502",
+        "description":"Covers AutoML, NAS, hyperparameter tuning, compression, quantization, and pruning."
+    },
+    {
+        "course_code":"CSAI607",
+        "course_title":"Time Series Forecasting",
+        "department":"Computer Science and Engineering",
+        "semester":6,
+        "credits":3,
+        "prerequisites":"CSAI401;CSAI502",
+        "description":"Covers ARIMA, Prophet, LSTM, Transformer forecasting, and anomaly detection."
+    },
+    {
+        "course_code":"CSAI608",
+        "course_title":"Recommender Systems",
+        "department":"Computer Science and Engineering",
+        "semester":6,
+        "credits":3,
+        "prerequisites":"CSAI401;CSAI404",
+        "description":"Covers collaborative filtering, matrix factorization, deep recommenders, and ranking."
+    },
+    {
+        "course_code":"CSAI609",
+        "course_title":"Knowledge Graphs",
+        "department":"Computer Science and Engineering",
+        "semester":6,
+        "credits":3,
+        "prerequisites":"CSAI501",
+        "description":"Covers ontologies, RDF, SPARQL, knowledge-graph construction, and graph neural networks."
+    },
+    {
+        "course_code":"CSAI610",
+        "course_title":"AI for Finance",
+        "department":"Computer Science and Engineering",
+        "semester":6,
+        "credits":3,
+        "prerequisites":"CSAI607",
+        "description":"Covers credit scoring, fraud detection, algorithmic trading, and risk modelling."
+    },
+    {
+        "course_code":"CSAI611",
+        "course_title":"AI for Cyber-Physical Systems",
+        "department":"Computer Science and Engineering",
+        "semester":6,
+        "credits":3,
+        "prerequisites":"CSAI504;CSAI508",
+        "description":"Covers digital twins, industrial IoT, autonomous vehicles, and safety-critical AI."
+    },
+    {
+        "course_code":"CSAI612",
+        "course_title":"Cloud-Native AI",
+        "department":"Computer Science and Engineering",
+        "semester":6,
+        "credits":3,
+        "prerequisites":"CSAI505;CSAI503",
+        "description":"Covers GPU clusters, distributed training, model serving, and Kubernetes-based AI platforms."
+    },
+    {
+        "course_code":"CSAI613",
+        "course_title":"Major Project Phase I",
+        "department":"Computer Science and Engineering",
+        "semester":6,
+        "credits":6,
+        "prerequisites":"CSAI505;CSAI315",
+        "description":"Requires students to identify a problem, conduct literature review, design a system, and deliver a prototype."
+    },
+    {
+        "course_code":"CSAI614",
+        "course_title":"Industry Internship",
+        "department":"Computer Science and Engineering",
+        "semester":6,
+        "credits":4,
+        "prerequisites":"CSAI505",
+        "description":"Provides supervised industry exposure in AI, software, data, cloud, or cybersecurity roles."
+    },
+    {
+        "course_code":"CSAI615",
+        "course_title":"Advanced ML Laboratory",
+        "department":"Computer Science and Engineering",
+        "semester":6,
+        "credits":1,
+        "prerequisites":"CSAI502",
+        "description":"Provides hands-on advanced ML, AutoML, and reproducible research experiments."
+    },
+    {
+        "course_code":"CSAI616",
+        "course_title":"AI Ethics Laboratory",
+        "department":"Computer Science and Engineering",
+        "semester":6,
+        "credits":1,
+        "prerequisites":"CSAI601",
+        "description":"Provides bias audits, fairness metrics, explainability dashboards, and responsible AI documentation."
+    },
+    {
+        "course_code":"CSAI617",
+        "course_title":"Research and Innovation Lab",
+        "department":"Computer Science and Engineering",
+        "semester":6,
+        "credits":2,
+        "prerequisites":"CSAI315",
+        "description":"Requires students to conduct supervised research or innovation projects."
+    },
+    {
+        "course_code":"CSAI618",
+        "course_title":"Industry-Sponsored Project",
+        "department":"Computer Science and Engineering",
+        "semester":6,
+        "credits":3,
+        "prerequisites":"CSAI614",
+        "description":"Requires students to solve an industry-defined problem using AI or software methods."
+    },
+    {
+        "course_code":"CSAI701",
+        "course_title":"Major Project Phase II",
+        "department":"Computer Science and Engineering",
+        "semester":7,
+        "credits":8,
+        "prerequisites":"CSAI613",
+        "description":"Requires completion, testing, deployment, documentation, and viva-voce of an AI\/CSE capstone project."
+    },
+    {
+        "course_code":"CSAI702",
+        "course_title":"Industry Internship and Professional Practice",
+        "department":"Computer Science and Engineering",
+        "semester":7,
+        "credits":4,
+        "prerequisites":"CSAI614",
+        "description":"Provides extended industry exposure, mentoring, and deliverable-based work."
+    },
+    {
+        "course_code":"CSAI703",
+        "course_title":"Professional Ethics and Employability",
+        "department":"General Studies",
+        "semester":7,
+        "credits":2,
+        "prerequisites":null,
+        "description":"Covers ethics, communication, interview prep, teamwork, entrepreneurship, and IP."
+    },
+    {
+        "course_code":"CSAI704",
+        "course_title":"AI Product Management",
+        "department":"Computer Science and Engineering",
+        "semester":7,
+        "credits":3,
+        "prerequisites":"CSAI505",
+        "description":"Covers AI product discovery, roadmaps, metrics, and responsible deployment."
+    },
+    {
+        "course_code":"CSAI705",
+        "course_title":"AI Entrepreneurship",
+        "department":"Computer Science and Engineering",
+        "semester":7,
+        "credits":3,
+        "prerequisites":"CSAI704",
+        "description":"Covers opportunity identification, MVP, funding, IP, and go-to-market strategy."
+    },
+    {
+        "course_code":"CSAI706",
+        "course_title":"Advanced Generative AI",
+        "department":"Computer Science and Engineering",
+        "semester":7,
+        "credits":3,
+        "prerequisites":"CSAI602;CSAI501",
+        "description":"Covers LLM alignment, agents, tool use, multimodal generation, and enterprise deployment."
+    },
+    {
+        "course_code":"CSAI707",
+        "course_title":"Autonomous AI Agents",
+        "department":"Computer Science and Engineering",
+        "semester":7,
+        "credits":3,
+        "prerequisites":"CSAI706;CSAI508",
+        "description":"Covers agent architectures, planning, memory, tool use, and multi-agent systems."
+    },
+    {
+        "course_code":"CSAI708",
+        "course_title":"AI Infrastructure",
+        "department":"Computer Science and Engineering",
+        "semester":7,
+        "credits":3,
+        "prerequisites":"CSAI612",
+        "description":"Covers distributed training, GPU scheduling, inference optimization, and scalable serving."
+    },
+    {
+        "course_code":"CSAI709",
+        "course_title":"AI for Social Good",
+        "department":"Computer Science and Engineering",
+        "semester":7,
+        "credits":3,
+        "prerequisites":"CSAI601",
+        "description":"Covers AI for education, agriculture, healthcare, climate, and public policy."
+    },
+    {
+        "course_code":"CSAI710",
+        "course_title":"Capstone Design and Innovation",
+        "department":"Computer Science and Engineering",
+        "semester":7,
+        "credits":4,
+        "prerequisites":"CSAI613",
+        "description":"Requires interdisciplinary teams to design and demonstrate an AI-enabled solution."
+    },
+    {
+        "course_code":"CSAI711",
+        "course_title":"Comprehensive Viva Voce",
+        "department":"Computer Science and Engineering",
+        "semester":7,
+        "credits":2,
+        "prerequisites":"CSAI701",
+        "description":"Evaluates integrated understanding of CSE, AI, ethics, and capstone learning."
+    },
+    {
+        "course_code":"CSAI712",
+        "course_title":"Program Elective I",
+        "department":"Computer Science and Engineering",
+        "semester":7,
+        "credits":3,
+        "prerequisites":null,
+        "description":"Allows students to select an approved advanced elective."
+    },
+    {
+        "course_code":"CSAI713",
+        "course_title":"Program Elective II",
+        "department":"Computer Science and Engineering",
+        "semester":7,
+        "credits":3,
+        "prerequisites":null,
+        "description":"Allows students to select an approved advanced elective."
+    },
+    {
+        "course_code":"CSAI714",
+        "course_title":"Research Thesis",
+        "department":"Computer Science and Engineering",
+        "semester":7,
+        "credits":6,
+        "prerequisites":"CSAI617",
+        "description":"Requires independent research under faculty supervision with thesis or manuscript."
+    },
+    {
+        "course_code":"ECE101",
+        "course_title":"Electronic Devices and Circuits",
+        "department":"Electronics and Communication Engineering",
+        "semester":1,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers semiconductor physics, diodes, transistors, amplifiers, and basic electronic circuits."
+    },
+    {
+        "course_code":"ECE201",
+        "course_title":"Signals and Systems",
+        "department":"Electronics and Communication Engineering",
+        "semester":2,
+        "credits":4,
+        "prerequisites":"CSAI103",
+        "description":"Covers continuous and discrete signals, LTI systems, Fourier analysis, and sampling."
+    },
+    {
+        "course_code":"ECE202",
+        "course_title":"Analog Communication",
+        "department":"Electronics and Communication Engineering",
+        "semester":2,
+        "credits":4,
+        "prerequisites":"ECE201",
+        "description":"Covers amplitude, frequency, and phase modulation, noise, and communication systems."
+    },
+    {
+        "course_code":"ECE301",
+        "course_title":"Digital Signal Processing",
+        "department":"Electronics and Communication Engineering",
+        "semester":3,
+        "credits":4,
+        "prerequisites":"ECE201",
+        "description":"Covers discrete-time signals, Z-transform, DFT, FFT, filters, and DSP applications."
+    },
+    {
+        "course_code":"ECE302",
+        "course_title":"Microprocessors and Microcontrollers",
+        "department":"Electronics and Communication Engineering",
+        "semester":3,
+        "credits":4,
+        "prerequisites":"CSAI204",
+        "description":"Covers 8085, 8086, ARM, interrupts, memory interfacing, and embedded programming."
+    },
+    {
+        "course_code":"ECE303",
+        "course_title":"VLSI Design",
+        "department":"Electronics and Communication Engineering",
+        "semester":3,
+        "credits":4,
+        "prerequisites":"CSAI204",
+        "description":"Covers CMOS logic, RTL design, Verilog, FPGA, and digital IC design flow."
+    },
+    {
+        "course_code":"ECE304",
+        "course_title":"Antennas and Wave Propagation",
+        "department":"Electronics and Communication Engineering",
+        "semester":3,
+        "credits":3,
+        "prerequisites":"ECE202",
+        "description":"Covers antenna fundamentals, radiation patterns, propagation models, and wireless links."
+    },
+    {
+        "course_code":"ECE401",
+        "course_title":"Digital Communication",
+        "department":"Electronics and Communication Engineering",
+        "semester":4,
+        "credits":4,
+        "prerequisites":"ECE202",
+        "description":"Covers sampling, quantization, line coding, modulation, error control, and spread spectrum."
+    },
+    {
+        "course_code":"ECE402",
+        "course_title":"Wireless Communication",
+        "department":"Electronics and Communication Engineering",
+        "semester":4,
+        "credits":3,
+        "prerequisites":"ECE304",
+        "description":"Covers cellular systems, 4G\/5G, MIMO, OFDM, and wireless channel modelling."
+    },
+    {
+        "course_code":"ECE403",
+        "course_title":"Embedded System Design",
+        "department":"Electronics and Communication Engineering",
+        "semester":4,
+        "credits":4,
+        "prerequisites":"ECE302",
+        "description":"Covers embedded C, RTOS, sensors, actuators, interfacing, and IoT device design."
+    },
+    {
+        "course_code":"ECE404",
+        "course_title":"VLSI Physical Design",
+        "department":"Electronics and Communication Engineering",
+        "semester":4,
+        "credits":3,
+        "prerequisites":"ECE303",
+        "description":"Covers floorplanning, placement, routing, timing closure, and physical verification."
+    },
+    {
+        "course_code":"ECE405",
+        "course_title":"Radar and Navigation",
+        "department":"Electronics and Communication Engineering",
+        "semester":4,
+        "credits":3,
+        "prerequisites":"ECE401",
+        "description":"Covers radar principles, target detection, tracking, GPS, and navigation systems."
+    },
+    {
+        "course_code":"ECE501",
+        "course_title":"Optical Communication",
+        "department":"Electronics and Communication Engineering",
+        "semester":5,
+        "credits":3,
+        "prerequisites":"ECE401",
+        "description":"Covers optical fibers, lasers, photodetectors, WDM, and optical network design."
+    },
+    {
+        "course_code":"ECE502",
+        "course_title":"Microwave Engineering",
+        "department":"Electronics and Communication Engineering",
+        "semester":5,
+        "credits":3,
+        "prerequisites":"ECE401",
+        "description":"Covers transmission lines, waveguides, microwave components, and RF system design."
+    },
+    {
+        "course_code":"ECE503",
+        "course_title":"5G and Beyond Networks",
+        "department":"Electronics and Communication Engineering",
+        "semester":5,
+        "credits":3,
+        "prerequisites":"ECE402",
+        "description":"Covers 5G architecture, massive MIMO, network slicing, and 6G research directions."
+    },
+    {
+        "course_code":"ECE504",
+        "course_title":"AI for Communications",
+        "department":"Electronics and Communication Engineering",
+        "semester":5,
+        "credits":3,
+        "prerequisites":"CSAI401;ECE402",
+        "description":"Covers ML for channel estimation, beamforming, resource allocation, and intelligent networks."
+    },
+    {
+        "course_code":"ECE505",
+        "course_title":"Embedded AI",
+        "department":"Electronics and Communication Engineering",
+        "semester":5,
+        "credits":3,
+        "prerequisites":"CSAI504;ECE403",
+        "description":"Covers TinyML, edge inference, model compression, and real-time embedded AI."
+    },
+    {
+        "course_code":"ECE601",
+        "course_title":"RFIC Design",
+        "department":"Electronics and Communication Engineering",
+        "semester":6,
+        "credits":3,
+        "prerequisites":"ECE502",
+        "description":"Covers RF integrated circuits, low-noise amplifiers, mixers, and transceiver design."
+    },
+    {
+        "course_code":"ECE602",
+        "course_title":"Satellite Communication",
+        "department":"Electronics and Communication Engineering",
+        "semester":6,
+        "credits":3,
+        "prerequisites":"ECE401",
+        "description":"Covers satellite orbits, link budgets, modulation, and satellite network design."
+    },
+    {
+        "course_code":"ECE603",
+        "course_title":"IoT Security",
+        "department":"Electronics and Communication Engineering",
+        "semester":6,
+        "credits":3,
+        "prerequisites":"CSAI310;ECE403",
+        "description":"Covers IoT threats, device authentication, secure firmware, and network security."
+    },
+    {
+        "course_code":"ECE604",
+        "course_title":"Major Project I",
+        "department":"Electronics and Communication Engineering",
+        "semester":6,
+        "credits":4,
+        "prerequisites":"ECE403",
+        "description":"Requires students to design and prototype an electronics or communication system."
+    },
+    {
+        "course_code":"ECE701",
+        "course_title":"Major Project II",
+        "department":"Electronics and Communication Engineering",
+        "semester":7,
+        "credits":6,
+        "prerequisites":"ECE604",
+        "description":"Requires completion, testing, and demonstration of an electronics\/communication project."
+    },
+    {
+        "course_code":"ECE702",
+        "course_title":"Industry Internship",
+        "department":"Electronics and Communication Engineering",
+        "semester":7,
+        "credits":4,
+        "prerequisites":"ECE403",
+        "description":"Provides industry exposure in embedded systems, telecom, VLSI, or IoT domains."
+    },
+    {
+        "course_code":"ME101",
+        "course_title":"Engineering Mechanics",
+        "department":"Mechanical Engineering",
+        "semester":1,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers statics, dynamics, friction, equilibrium, and motion of rigid bodies."
+    },
+    {
+        "course_code":"ME102",
+        "course_title":"Engineering Thermodynamics",
+        "department":"Mechanical Engineering",
+        "semester":1,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers laws of thermodynamics, entropy, energy analysis, and thermodynamic cycles."
+    },
+    {
+        "course_code":"ME201",
+        "course_title":"Strength of Materials",
+        "department":"Mechanical Engineering",
+        "semester":2,
+        "credits":4,
+        "prerequisites":"ME101",
+        "description":"Covers stress, strain, bending, torsion, columns, and structural member design."
+    },
+    {
+        "course_code":"ME202",
+        "course_title":"Fluid Mechanics",
+        "department":"Mechanical Engineering",
+        "semester":2,
+        "credits":4,
+        "prerequisites":"ME101",
+        "description":"Covers fluid properties, continuity, Bernoulli's equation, pipe flow, and turbomachinery."
+    },
+    {
+        "course_code":"ME203",
+        "course_title":"Manufacturing Processes",
+        "department":"Mechanical Engineering",
+        "semester":2,
+        "credits":3,
+        "prerequisites":null,
+        "description":"Covers casting, forming, machining, welding, and modern manufacturing methods."
+    },
+    {
+        "course_code":"ME204",
+        "course_title":"Thermodynamics and Heat Transfer",
+        "department":"Mechanical Engineering",
+        "semester":2,
+        "credits":4,
+        "prerequisites":"ME102",
+        "description":"Covers conduction, convection, radiation, heat exchangers, and thermal systems."
+    },
+    {
+        "course_code":"ME301",
+        "course_title":"Machine Design",
+        "department":"Mechanical Engineering",
+        "semester":3,
+        "credits":4,
+        "prerequisites":"ME201",
+        "description":"Covers design of shafts, gears, bearings, springs, and mechanical components."
+    },
+    {
+        "course_code":"ME302",
+        "course_title":"Dynamics of Machinery",
+        "department":"Mechanical Engineering",
+        "semester":3,
+        "credits":4,
+        "prerequisites":"ME101",
+        "description":"Covers kinematics, dynamics, balancing, vibration, and mechanism analysis."
+    },
+    {
+        "course_code":"ME303",
+        "course_title":"IC Engines and Automotive Systems",
+        "department":"Mechanical Engineering",
+        "semester":3,
+        "credits":3,
+        "prerequisites":"ME102",
+        "description":"Covers engine cycles, fuel systems, transmission, braking, and vehicle dynamics."
+    },
+    {
+        "course_code":"ME304",
+        "course_title":"CAD\/CAM and CNC",
+        "department":"Mechanical Engineering",
+        "semester":3,
+        "credits":3,
+        "prerequisites":"CSAI105",
+        "description":"Covers CAD modelling, CAM, CNC programming, and digital manufacturing."
+    },
+    {
+        "course_code":"ME305",
+        "course_title":"Refrigeration and Air Conditioning",
+        "department":"Mechanical Engineering",
+        "semester":3,
+        "credits":3,
+        "prerequisites":"ME204",
+        "description":"Covers vapor compression cycles, psychrometry, and HVAC system design."
+    },
+    {
+        "course_code":"ME401",
+        "course_title":"Finite Element Methods",
+        "department":"Mechanical Engineering",
+        "semester":4,
+        "credits":4,
+        "prerequisites":"ME201",
+        "description":"Covers FEM formulation, meshing, boundary conditions, and structural analysis."
+    },
+    {
+        "course_code":"ME402",
+        "course_title":"Robotics and Automation",
+        "department":"Mechanical Engineering",
+        "semester":4,
+        "credits":3,
+        "prerequisites":"ME302",
+        "description":"Covers robot kinematics, sensors, actuators, control, and industrial automation."
+    },
+    {
+        "course_code":"ME403",
+        "course_title":"Additive Manufacturing",
+        "department":"Mechanical Engineering",
+        "semester":4,
+        "credits":3,
+        "prerequisites":"ME203",
+        "description":"Covers 3D printing processes, materials, design for AM, and applications."
+    },
+    {
+        "course_code":"ME404",
+        "course_title":"Mechatronics",
+        "department":"Mechanical Engineering",
+        "semester":4,
+        "credits":3,
+        "prerequisites":"ECE302",
+        "description":"Covers integration of mechanical, electronics, and control systems for automation."
+    },
+    {
+        "course_code":"ME405",
+        "course_title":"Electric Vehicles",
+        "department":"Mechanical Engineering",
+        "semester":4,
+        "credits":3,
+        "prerequisites":"ME303",
+        "description":"Covers EV architecture, batteries, motors, power electronics, and charging systems."
+    },
+    {
+        "course_code":"ME501",
+        "course_title":"Computational Fluid Dynamics",
+        "department":"Mechanical Engineering",
+        "semester":5,
+        "credits":3,
+        "prerequisites":"ME202;ME401",
+        "description":"Covers CFD fundamentals, discretization, turbulence models, and simulation."
+    },
+    {
+        "course_code":"ME502",
+        "course_title":"Vibration Analysis",
+        "department":"Mechanical Engineering",
+        "semester":5,
+        "credits":3,
+        "prerequisites":"ME302",
+        "description":"Covers free and forced vibration, damping, modal analysis, and machine condition monitoring."
+    },
+    {
+        "course_code":"ME503",
+        "course_title":"Industrial Automation and Industry 4.0",
+        "department":"Mechanical Engineering",
+        "semester":5,
+        "credits":3,
+        "prerequisites":"ME402",
+        "description":"Covers PLC, SCADA, digital twins, IoT, and smart manufacturing."
+    },
+    {
+        "course_code":"ME504",
+        "course_title":"AI for Mechanical Systems",
+        "department":"Mechanical Engineering",
+        "semester":5,
+        "credits":3,
+        "prerequisites":"CSAI401;ME401",
+        "description":"Covers ML for predictive maintenance, design optimization, and thermal-system analysis."
+    },
+    {
+        "course_code":"ME505",
+        "course_title":"Major Project I",
+        "department":"Mechanical Engineering",
+        "semester":5,
+        "credits":4,
+        "prerequisites":"ME301",
+        "description":"Requires students to design and prototype a mechanical system."
+    },
+    {
+        "course_code":"ME601",
+        "course_title":"Major Project II",
+        "department":"Mechanical Engineering",
+        "semester":6,
+        "credits":6,
+        "prerequisites":"ME505",
+        "description":"Requires completion, testing, and demonstration of a mechanical project."
+    },
+    {
+        "course_code":"CE101",
+        "course_title":"Engineering Mechanics",
+        "department":"Civil Engineering",
+        "semester":1,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers statics, dynamics, equilibrium, and structural analysis basics."
+    },
+    {
+        "course_code":"CE102",
+        "course_title":"Building Materials and Construction",
+        "department":"Civil Engineering",
+        "semester":1,
+        "credits":3,
+        "prerequisites":null,
+        "description":"Covers cement, concrete, steel, bricks, timber, and construction methods."
+    },
+    {
+        "course_code":"CE201",
+        "course_title":"Surveying",
+        "department":"Civil Engineering",
+        "semester":2,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers chain surveying, leveling, theodolite, GPS, and contouring."
+    },
+    {
+        "course_code":"CE202",
+        "course_title":"Structural Analysis",
+        "department":"Civil Engineering",
+        "semester":2,
+        "credits":4,
+        "prerequisites":"CE101",
+        "description":"Covers determinate and indeterminate structures, trusses, frames, and influence lines."
+    },
+    {
+        "course_code":"CE203",
+        "course_title":"Concrete Technology",
+        "department":"Civil Engineering",
+        "semester":2,
+        "credits":3,
+        "prerequisites":null,
+        "description":"Covers cement chemistry, concrete mix design, admixtures, and testing."
+    },
+    {
+        "course_code":"CE204",
+        "course_title":"Fluid Mechanics and Hydraulics",
+        "department":"Civil Engineering",
+        "semester":2,
+        "credits":4,
+        "prerequisites":"CE101",
+        "description":"Covers fluid properties, flow, pipes, channels, and hydraulic machines."
+    },
+    {
+        "course_code":"CE301",
+        "course_title":"Design of Reinforced Concrete Structures",
+        "department":"Civil Engineering",
+        "semester":3,
+        "credits":4,
+        "prerequisites":"CE202;CE203",
+        "description":"Covers RC beams, columns, slabs, footings, and limit-state design."
+    },
+    {
+        "course_code":"CE302",
+        "course_title":"Geotechnical Engineering",
+        "department":"Civil Engineering",
+        "semester":3,
+        "credits":4,
+        "prerequisites":"CE204",
+        "description":"Covers soil properties, compaction, bearing capacity, and foundation design."
+    },
+    {
+        "course_code":"CE303",
+        "course_title":"Transportation Engineering",
+        "department":"Civil Engineering",
+        "semester":3,
+        "credits":3,
+        "prerequisites":null,
+        "description":"Covers highway design, traffic engineering, pavement design, and transportation planning."
+    },
+    {
+        "course_code":"CE304",
+        "course_title":"Environmental Engineering",
+        "department":"Civil Engineering",
+        "semester":3,
+        "credits":3,
+        "prerequisites":null,
+        "description":"Covers water supply, wastewater treatment, air pollution, and solid waste management."
+    },
+    {
+        "course_code":"CE305",
+        "course_title":"Construction Management",
+        "department":"Civil Engineering",
+        "semester":3,
+        "credits":3,
+        "prerequisites":null,
+        "description":"Covers project planning, scheduling, cost control, and construction safety."
+    },
+    {
+        "course_code":"CE401",
+        "course_title":"Design of Steel Structures",
+        "department":"Civil Engineering",
+        "semester":4,
+        "credits":4,
+        "prerequisites":"CE301",
+        "description":"Covers steel connections, tension members, compression members, and beam design."
+    },
+    {
+        "course_code":"CE402",
+        "course_title":"Foundation Engineering",
+        "department":"Civil Engineering",
+        "semester":4,
+        "credits":4,
+        "prerequisites":"CE302",
+        "description":"Covers shallow and deep foundations, retaining walls, and soil-structure interaction."
+    },
+    {
+        "course_code":"CE403",
+        "course_title":"Earthquake Resistant Design",
+        "department":"Civil Engineering",
+        "semester":4,
+        "credits":3,
+        "prerequisites":"CE301",
+        "description":"Covers seismic design, base isolation, ductility, and code-based design."
+    },
+    {
+        "course_code":"CE404",
+        "course_title":"BIM and Digital Construction",
+        "department":"Civil Engineering",
+        "semester":4,
+        "credits":3,
+        "prerequisites":"CSAI105",
+        "description":"Covers BIM workflows, Revit, clash detection, and digital construction management."
+    },
+    {
+        "course_code":"CE405",
+        "course_title":"Smart Cities and Infrastructure",
+        "department":"Civil Engineering",
+        "semester":4,
+        "credits":3,
+        "prerequisites":"CSAI401",
+        "description":"Covers IoT, digital twins, AI, and smart-city infrastructure planning."
+    },
+    {
+        "course_code":"CE501",
+        "course_title":"Major Project I",
+        "department":"Civil Engineering",
+        "semester":5,
+        "credits":4,
+        "prerequisites":"CE301",
+        "description":"Requires students to design and analyze a civil engineering structure."
+    },
+    {
+        "course_code":"CE601",
+        "course_title":"Major Project II",
+        "department":"Civil Engineering",
+        "semester":6,
+        "credits":6,
+        "prerequisites":"CE501",
+        "description":"Requires completion, testing, and demonstration of a civil project."
+    },
+    {
+        "course_code":"EE101",
+        "course_title":"Basic Electrical Engineering",
+        "department":"Electrical and Electronics Engineering",
+        "semester":1,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers DC circuits, AC circuits, transformers, machines, and electrical safety."
+    },
+    {
+        "course_code":"EE201",
+        "course_title":"Network Analysis",
+        "department":"Electrical and Electronics Engineering",
+        "semester":2,
+        "credits":4,
+        "prerequisites":"EE101",
+        "description":"Covers circuit theorems, transient analysis, two-port networks, and Laplace transforms."
+    },
+    {
+        "course_code":"EE202",
+        "course_title":"Electrical Machines",
+        "department":"Electrical and Electronics Engineering",
+        "semester":2,
+        "credits":4,
+        "prerequisites":"EE101",
+        "description":"Covers DC machines, transformers, induction motors, and synchronous machines."
+    },
+    {
+        "course_code":"EE203",
+        "course_title":"Power Electronics",
+        "department":"Electrical and Electronics Engineering",
+        "semester":2,
+        "credits":4,
+        "prerequisites":"EE101",
+        "description":"Covers power semiconductor devices, converters, inverters, and motor drives."
+    },
+    {
+        "course_code":"EE301",
+        "course_title":"Control Systems",
+        "department":"Electrical and Electronics Engineering",
+        "semester":3,
+        "credits":4,
+        "prerequisites":"EE201",
+        "description":"Covers transfer functions, stability, PID control, and control-system design."
+    },
+    {
+        "course_code":"EE302",
+        "course_title":"Power Systems",
+        "department":"Electrical and Electronics Engineering",
+        "semester":3,
+        "credits":4,
+        "prerequisites":"EE202",
+        "description":"Covers generation, transmission, distribution, protection, and power-system analysis."
+    },
+    {
+        "course_code":"EE303",
+        "course_title":"Renewable Energy Systems",
+        "department":"Electrical and Electronics Engineering",
+        "semester":3,
+        "credits":3,
+        "prerequisites":null,
+        "description":"Covers solar, wind, hydro, biomass, and energy-storage systems."
+    },
+    {
+        "course_code":"EE304",
+        "course_title":"Electric Vehicles and Charging Infrastructure",
+        "department":"Electrical and Electronics Engineering",
+        "semester":3,
+        "credits":3,
+        "prerequisites":"EE203",
+        "description":"Covers EV powertrain, batteries, BMS, motors, and charging stations."
+    },
+    {
+        "course_code":"EE401",
+        "course_title":"Smart Grid Technologies",
+        "department":"Electrical and Electronics Engineering",
+        "semester":4,
+        "credits":3,
+        "prerequisites":"EE302",
+        "description":"Covers smart meters, demand response, microgrids, and grid modernization."
+    },
+    {
+        "course_code":"EE402",
+        "course_title":"Power System Protection",
+        "department":"Electrical and Electronics Engineering",
+        "semester":4,
+        "credits":3,
+        "prerequisites":"EE302",
+        "description":"Covers relays, circuit breakers, protection schemes, and fault analysis."
+    },
+    {
+        "course_code":"EE403",
+        "course_title":"Industrial Automation",
+        "department":"Electrical and Electronics Engineering",
+        "semester":4,
+        "credits":3,
+        "prerequisites":"EE301",
+        "description":"Covers PLC, SCADA, HMI, sensors, and industrial control systems."
+    },
+    {
+        "course_code":"EE404",
+        "course_title":"AI for Power Systems",
+        "department":"Electrical and Electronics Engineering",
+        "semester":4,
+        "credits":3,
+        "prerequisites":"CSAI401;EE302",
+        "description":"Covers ML for load forecasting, fault detection, and grid optimization."
+    },
+    {
+        "course_code":"EE501",
+        "course_title":"Major Project I",
+        "department":"Electrical and Electronics Engineering",
+        "semester":5,
+        "credits":4,
+        "prerequisites":"EE301",
+        "description":"Requires students to design and prototype an electrical system."
+    },
+    {
+        "course_code":"EE601",
+        "course_title":"Major Project II",
+        "department":"Electrical and Electronics Engineering",
+        "semester":6,
+        "credits":6,
+        "prerequisites":"EE501",
+        "description":"Requires completion, testing, and demonstration of an electrical project."
+    },
+    {
+        "course_code":"LAW101",
+        "course_title":"Constitutional Law I",
+        "department":"Law",
+        "semester":1,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers Indian constitutional framework, fundamental rights, directive principles, and union-state relations."
+    },
+    {
+        "course_code":"LAW102",
+        "course_title":"Law of Contracts",
+        "department":"Law",
+        "semester":1,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers offer, acceptance, consideration, capacity, free consent, and breach of contract."
+    },
+    {
+        "course_code":"LAW103",
+        "course_title":"Law of Torts",
+        "department":"Law",
+        "semester":1,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers negligence, nuisance, defamation, vicarious liability, and consumer protection."
+    },
+    {
+        "course_code":"LAW201",
+        "course_title":"Family Law",
+        "department":"Law",
+        "semester":2,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers marriage, divorce, maintenance, adoption, succession, and personal laws."
+    },
+    {
+        "course_code":"LAW202",
+        "course_title":"Criminal Law I",
+        "department":"Law",
+        "semester":2,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers elements of crime, mens rea, offences against body, property, and state."
+    },
+    {
+        "course_code":"LAW203",
+        "course_title":"Property Law",
+        "department":"Law",
+        "semester":2,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers transfer of property, mortgages, leases, gifts, and easements."
+    },
+    {
+        "course_code":"LAW301",
+        "course_title":"Corporate Law",
+        "department":"Law",
+        "semester":3,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers company formation, governance, directors, meetings, and corporate compliance."
+    },
+    {
+        "course_code":"LAW302",
+        "course_title":"Cyber Law and Data Protection",
+        "department":"Law",
+        "semester":3,
+        "credits":4,
+        "prerequisites":"CSAI310",
+        "description":"Covers IT Act, data privacy, cybercrime, digital evidence, and AI regulation."
+    },
+    {
+        "course_code":"LAW303",
+        "course_title":"Intellectual Property Rights",
+        "department":"Law",
+        "semester":3,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers patents, trademarks, copyrights, trade secrets, and IP enforcement."
+    },
+    {
+        "course_code":"LAW304",
+        "course_title":"Environmental Law",
+        "department":"Law",
+        "semester":3,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers environmental protection, pollution control, EIA, and climate law."
+    },
+    {
+        "course_code":"LAW401",
+        "course_title":"Labour and Industrial Law",
+        "department":"Law",
+        "semester":4,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers industrial disputes, trade unions, wages, social security, and labour welfare."
+    },
+    {
+        "course_code":"LAW402",
+        "course_title":"Taxation Law",
+        "department":"Law",
+        "semester":4,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers income tax, GST, corporate tax, and tax planning."
+    },
+    {
+        "course_code":"LAW403",
+        "course_title":"International Trade Law",
+        "department":"Law",
+        "semester":4,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers WTO, international contracts, arbitration, and cross-border disputes."
+    },
+    {
+        "course_code":"LAW404",
+        "course_title":"AI and Technology Law",
+        "department":"Law",
+        "semester":4,
+        "credits":4,
+        "prerequisites":"CSAI501",
+        "description":"Covers AI liability, algorithmic accountability, data governance, and emerging tech regulation."
+    },
+    {
+        "course_code":"LAW501",
+        "course_title":"Moot Court and Clinical Legal Education",
+        "department":"Law",
+        "semester":5,
+        "credits":4,
+        "prerequisites":"LAW101",
+        "description":"Provides practical training in drafting, advocacy, client counselling, and moot-court argumentation."
+    },
+    {
+        "course_code":"LAW502",
+        "course_title":"Legal Research and Writing",
+        "department":"Law",
+        "semester":5,
+        "credits":3,
+        "prerequisites":null,
+        "description":"Covers legal research methods, case analysis, drafting, and legal writing."
+    },
+    {
+        "course_code":"LAW601",
+        "course_title":"Internship and Legal Practice",
+        "department":"Law",
+        "semester":6,
+        "credits":4,
+        "prerequisites":"LAW501",
+        "description":"Provides supervised legal internship and practical exposure."
+    },
+    {
+        "course_code":"MGT101",
+        "course_title":"Principles of Management",
+        "department":"Management",
+        "semester":1,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers planning, organizing, staffing, leading, and controlling in organizations."
+    },
+    {
+        "course_code":"MGT102",
+        "course_title":"Financial Accounting",
+        "department":"Management",
+        "semester":1,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers journal entries, ledgers, trial balance, financial statements, and ratio analysis."
+    },
+    {
+        "course_code":"MGT103",
+        "course_title":"Microeconomics",
+        "department":"Management",
+        "semester":1,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers demand, supply, elasticity, consumer behaviour, and market structures."
+    },
+    {
+        "course_code":"MGT201",
+        "course_title":"Marketing Management",
+        "department":"Management",
+        "semester":2,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers market research, segmentation, branding, pricing, and digital marketing."
+    },
+    {
+        "course_code":"MGT202",
+        "course_title":"Organizational Behaviour",
+        "department":"Management",
+        "semester":2,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers motivation, leadership, team dynamics, culture, and organizational change."
+    },
+    {
+        "course_code":"MGT203",
+        "course_title":"Business Statistics",
+        "department":"Management",
+        "semester":2,
+        "credits":4,
+        "prerequisites":"CSAI206",
+        "description":"Covers descriptive statistics, probability, hypothesis testing, and regression for business."
+    },
+    {
+        "course_code":"MGT301",
+        "course_title":"Human Resource Management",
+        "department":"Management",
+        "semester":3,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers recruitment, training, performance appraisal, compensation, and employee relations."
+    },
+    {
+        "course_code":"MGT302",
+        "course_title":"Financial Management",
+        "department":"Management",
+        "semester":3,
+        "credits":4,
+        "prerequisites":"MGT102",
+        "description":"Covers capital budgeting, working capital, cost of capital, and financial planning."
+    },
+    {
+        "course_code":"MGT303",
+        "course_title":"Operations Management",
+        "department":"Management",
+        "semester":3,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers production planning, inventory, quality management, and supply chain."
+    },
+    {
+        "course_code":"MGT304",
+        "course_title":"Business Analytics",
+        "department":"Management",
+        "semester":3,
+        "credits":4,
+        "prerequisites":"CSAI401",
+        "description":"Covers data-driven decision-making, dashboards, predictive analytics, and BI tools."
+    },
+    {
+        "course_code":"MGT401",
+        "course_title":"Strategic Management",
+        "department":"Management",
+        "semester":4,
+        "credits":4,
+        "prerequisites":"MGT101",
+        "description":"Covers competitive strategy, industry analysis, corporate strategy, and strategic execution."
+    },
+    {
+        "course_code":"MGT402",
+        "course_title":"Digital Marketing",
+        "department":"Management",
+        "semester":4,
+        "credits":4,
+        "prerequisites":"MGT201",
+        "description":"Covers SEO, social media, content marketing, analytics, and performance marketing."
+    },
+    {
+        "course_code":"MGT403",
+        "course_title":"Entrepreneurship and Startup Management",
+        "department":"Management",
+        "semester":4,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers opportunity identification, business models, funding, and startup scaling."
+    },
+    {
+        "course_code":"MGT404",
+        "course_title":"Supply Chain Management",
+        "department":"Management",
+        "semester":4,
+        "credits":4,
+        "prerequisites":"MGT303",
+        "description":"Covers procurement, logistics, inventory, demand planning, and supply-chain analytics."
+    },
+    {
+        "course_code":"MGT405",
+        "course_title":"AI for Business",
+        "department":"Management",
+        "semester":4,
+        "credits":4,
+        "prerequisites":"CSAI401",
+        "description":"Covers AI applications in marketing, finance, HR, operations, and customer experience."
+    },
+    {
+        "course_code":"MGT501",
+        "course_title":"International Business",
+        "department":"Management",
+        "semester":5,
+        "credits":4,
+        "prerequisites":"MGT401",
+        "description":"Covers global strategy, cross-border trade, international marketing, and global operations."
+    },
+    {
+        "course_code":"MGT502",
+        "course_title":"Investment Analysis and Portfolio Management",
+        "department":"Management",
+        "semester":5,
+        "credits":4,
+        "prerequisites":"MGT302",
+        "description":"Covers security valuation, portfolio theory, risk-return, and investment strategies."
+    },
+    {
+        "course_code":"MGT503",
+        "course_title":"Business Intelligence and Data Visualization",
+        "department":"Management",
+        "semester":5,
+        "credits":3,
+        "prerequisites":"CSAI401",
+        "description":"Covers BI tools, dashboards, KPIs, and data-driven decision-making."
+    },
+    {
+        "course_code":"MGT504",
+        "course_title":"Major Project I",
+        "department":"Management",
+        "semester":5,
+        "credits":4,
+        "prerequisites":"MGT401",
+        "description":"Requires students to conduct a business research or consulting project."
+    },
+    {
+        "course_code":"MGT601",
+        "course_title":"Major Project II",
+        "department":"Management",
+        "semester":6,
+        "credits":6,
+        "prerequisites":"MGT504",
+        "description":"Requires completion and presentation of a management research or industry project."
+    },
+    {
+        "course_code":"PHA101",
+        "course_title":"Pharmaceutical Chemistry I",
+        "department":"Pharmacy",
+        "semester":1,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers organic chemistry, medicinal chemistry, drug structure, and synthesis basics."
+    },
+    {
+        "course_code":"PHA102",
+        "course_title":"Human Anatomy and Physiology",
+        "department":"Pharmacy",
+        "semester":1,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers human body systems, organ functions, and physiological processes."
+    },
+    {
+        "course_code":"PHA201",
+        "course_title":"Pharmacology I",
+        "department":"Pharmacy",
+        "semester":2,
+        "credits":4,
+        "prerequisites":"PHA101",
+        "description":"Covers drug action, receptors, pharmacokinetics, and pharmacodynamics."
+    },
+    {
+        "course_code":"PHA202",
+        "course_title":"Pharmaceutics I",
+        "department":"Pharmacy",
+        "semester":2,
+        "credits":4,
+        "prerequisites":"PHA101",
+        "description":"Covers dosage forms, formulation, drug delivery, and quality control."
+    },
+    {
+        "course_code":"PHA301",
+        "course_title":"Pharmacology II",
+        "department":"Pharmacy",
+        "semester":3,
+        "credits":4,
+        "prerequisites":"PHA201",
+        "description":"Covers CNS, cardiovascular, autonomic, and antimicrobial pharmacology."
+    },
+    {
+        "course_code":"PHA302",
+        "course_title":"Pharmaceutical Analysis",
+        "department":"Pharmacy",
+        "semester":3,
+        "credits":4,
+        "prerequisites":"PHA101",
+        "description":"Covers analytical techniques, spectroscopy, chromatography, and drug analysis."
+    },
+    {
+        "course_code":"PHA303",
+        "course_title":"Pharmacognosy",
+        "department":"Pharmacy",
+        "semester":3,
+        "credits":4,
+        "prerequisites":"PHA101",
+        "description":"Covers natural drugs, phytochemistry, herbal medicine, and standardization."
+    },
+    {
+        "course_code":"PHA401",
+        "course_title":"Clinical Pharmacy and Therapeutics",
+        "department":"Pharmacy",
+        "semester":4,
+        "credits":4,
+        "prerequisites":"PHA301",
+        "description":"Covers patient counselling, drug therapy monitoring, and clinical decision support."
+    },
+    {
+        "course_code":"PHA402",
+        "course_title":"Pharmaceutical Biotechnology",
+        "department":"Pharmacy",
+        "semester":4,
+        "credits":4,
+        "prerequisites":"PHA301",
+        "description":"Covers biologics, recombinant proteins, vaccines, and gene therapy."
+    },
+    {
+        "course_code":"PHA403",
+        "course_title":"AI in Drug Discovery",
+        "department":"Pharmacy",
+        "semester":4,
+        "credits":3,
+        "prerequisites":"CSAI401;PHA301",
+        "description":"Covers ML for drug-target interaction, molecular property prediction, and drug design."
+    },
+    {
+        "course_code":"PHA501",
+        "course_title":"Major Project I",
+        "department":"Pharmacy",
+        "semester":5,
+        "credits":4,
+        "prerequisites":"PHA401",
+        "description":"Requires students to conduct pharmaceutical research or formulation development."
+    },
+    {
+        "course_code":"PHA601",
+        "course_title":"Major Project II",
+        "department":"Pharmacy",
+        "semester":6,
+        "credits":6,
+        "prerequisites":"PHA501",
+        "description":"Requires completion and presentation of a pharmacy research project."
+    },
+    {
+        "course_code":"ARCH101",
+        "course_title":"Basic Design and Architecture",
+        "department":"Architecture and Design",
+        "semester":1,
+        "credits":6,
+        "prerequisites":null,
+        "description":"Covers design fundamentals, spatial composition, form, and architectural representation."
+    },
+    {
+        "course_code":"ARCH201",
+        "course_title":"Building Construction and Materials",
+        "department":"Architecture and Design",
+        "semester":2,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers construction techniques, materials, structural systems, and building details."
+    },
+    {
+        "course_code":"ARCH202",
+        "course_title":"History of Architecture",
+        "department":"Architecture and Design",
+        "semester":2,
+        "credits":3,
+        "prerequisites":null,
+        "description":"Covers architectural styles, historical periods, and evolution of built form."
+    },
+    {
+        "course_code":"ARCH301",
+        "course_title":"Architectural Design Studio III",
+        "department":"Architecture and Design",
+        "semester":3,
+        "credits":8,
+        "prerequisites":"ARCH201",
+        "description":"Requires students to design a medium-scale building with site planning and detailing."
+    },
+    {
+        "course_code":"ARCH302",
+        "course_title":"Structural Systems",
+        "department":"Architecture and Design",
+        "semester":3,
+        "credits":4,
+        "prerequisites":"CE202",
+        "description":"Covers structural systems, load paths, and integration of structure with architecture."
+    },
+    {
+        "course_code":"ARCH303",
+        "course_title":"Sustainable Architecture",
+        "department":"Architecture and Design",
+        "semester":3,
+        "credits":3,
+        "prerequisites":null,
+        "description":"Covers green building, energy efficiency, passive design, and sustainable materials."
+    },
+    {
+        "course_code":"ARCH401",
+        "course_title":"Urban Planning and Design",
+        "department":"Architecture and Design",
+        "semester":4,
+        "credits":4,
+        "prerequisites":"ARCH301",
+        "description":"Covers urban form, land use, transportation, and city planning."
+    },
+    {
+        "course_code":"ARCH402",
+        "course_title":"BIM for Architecture",
+        "department":"Architecture and Design",
+        "semester":4,
+        "credits":3,
+        "prerequisites":"CSAI105",
+        "description":"Covers BIM workflows, Revit, coordination, and digital construction."
+    },
+    {
+        "course_code":"ARCH403",
+        "course_title":"AI in Architecture",
+        "department":"Architecture and Design",
+        "semester":4,
+        "credits":3,
+        "prerequisites":"CSAI401",
+        "description":"Covers generative design, AI-driven planning, and smart-building systems."
+    },
+    {
+        "course_code":"ARCH501",
+        "course_title":"Major Design Project",
+        "department":"Architecture and Design",
+        "semester":5,
+        "credits":8,
+        "prerequisites":"ARCH401",
+        "description":"Requires students to design a complex building with full documentation."
+    },
+    {
+        "course_code":"DES101",
+        "course_title":"Design Fundamentals",
+        "department":"Design",
+        "semester":1,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers elements of design, colour theory, composition, and visual communication."
+    },
+    {
+        "course_code":"DES201",
+        "course_title":"Graphic Design",
+        "department":"Design",
+        "semester":2,
+        "credits":4,
+        "prerequisites":"DES101",
+        "description":"Covers typography, layout, branding, and digital design tools."
+    },
+    {
+        "course_code":"DES202",
+        "course_title":"Product Design",
+        "department":"Design",
+        "semester":2,
+        "credits":4,
+        "prerequisites":"DES101",
+        "description":"Covers user research, ideation, prototyping, and product development."
+    },
+    {
+        "course_code":"DES301",
+        "course_title":"Interaction Design",
+        "department":"Design",
+        "semester":3,
+        "credits":4,
+        "prerequisites":"CSAI415",
+        "description":"Covers user-centred design, wireframing, usability, and digital product design."
+    },
+    {
+        "course_code":"DES302",
+        "course_title":"Motion Graphics and Animation",
+        "department":"Design",
+        "semester":3,
+        "credits":4,
+        "prerequisites":"DES201",
+        "description":"Covers animation principles, motion design, and video editing."
+    },
+    {
+        "course_code":"DES401",
+        "course_title":"UX Research and Usability Testing",
+        "department":"Design",
+        "semester":4,
+        "credits":4,
+        "prerequisites":"DES301",
+        "description":"Covers user interviews, usability testing, and design evaluation."
+    },
+    {
+        "course_code":"DES402",
+        "course_title":"AI in Design",
+        "department":"Design",
+        "semester":4,
+        "credits":3,
+        "prerequisites":"CSAI401",
+        "description":"Covers generative AI tools, creative workflows, and ethical AI in design."
+    },
+    {
+        "course_code":"DES501",
+        "course_title":"Major Design Project",
+        "department":"Design",
+        "semester":5,
+        "credits":6,
+        "prerequisites":"DES401",
+        "description":"Requires students to create a comprehensive design portfolio project."
+    },
+    {
+        "course_code":"JMC101",
+        "course_title":"Media and Communication",
+        "department":"J Journalism and Mass Communication",
+        "semester":1,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers communication theories, media history, and mass-communication processes."
+    },
+    {
+        "course_code":"JMC201",
+        "course_title":"Reporting and Editing",
+        "department":"J Journalism and Mass Communication",
+        "semester":2,
+        "credits":4,
+        "prerequisites":"JMC101",
+        "description":"Covers news writing, editing, interviewing, and newsroom practices."
+    },
+    {
+        "course_code":"JMC202",
+        "course_title":"Digital Media Production",
+        "department":"J Journalism and Mass Communication",
+        "semester":2,
+        "credits":4,
+        "prerequisites":"JMC101",
+        "description":"Covers video production, audio, editing, and digital storytelling."
+    },
+    {
+        "course_code":"JMC301",
+        "course_title":"Media Ethics and Law",
+        "department":"J Journalism and Mass Communication",
+        "semester":3,
+        "credits":4,
+        "prerequisites":"LAW101",
+        "description":"Covers press freedom, defamation, privacy, and media regulation."
+    },
+    {
+        "course_code":"JMC302",
+        "course_title":"Data Journalism",
+        "department":"Journalism and Mass Communication",
+        "semester":3,
+        "credits":4,
+        "prerequisites":"CSAI401",
+        "description":"Covers data analysis, visualization, and investigative data-driven reporting."
+    },
+    {
+        "course_code":"JMC401",
+        "course_title":"Strategic Communication",
+        "department":"J Journalism and Mass Communication",
+        "semester":4,
+        "credits":4,
+        "prerequisites":"MGT201",
+        "description":"Covers PR, corporate communication, and campaign management."
+    },
+    {
+        "course_code":"JMC402",
+        "course_title":"AI in Media",
+        "department":"J Journalism and Mass Communication",
+        "semester":4,
+        "credits":3,
+        "prerequisites":"CSAI401",
+        "description":"Covers AI-generated content, misinformation, and media automation."
+    },
+    {
+        "course_code":"JMC501",
+        "course_title":"Major Media Project",
+        "department":"J Journalism and Mass Communication",
+        "semester":5,
+        "credits":6,
+        "prerequisites":"JMC202",
+        "description":"Requires students to produce a documentary, news package, or digital media campaign."
+    },
+    {
+        "course_code":"HM101",
+        "course_title":"Introduction to Hospitality Industry",
+        "department":"Hospitality Management",
+        "semester":1,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers hotel operations, food and beverage, front office, and hospitality services."
+    },
+    {
+        "course_code":"HM201",
+        "course_title":"Food Production and Culinary Arts",
+        "department":"Hospitality Management",
+        "semester":2,
+        "credits":4,
+        "prerequisites":"HM101",
+        "description":"Covers cooking methods, kitchen operations, menu planning, and food safety."
+    },
+    {
+        "course_code":"HM202",
+        "course_title":"Front Office and Accommodation Operations",
+        "department":"Hospitality Management",
+        "semester":2,
+        "credits":4,
+        "prerequisites":"HM101",
+        "description":"Covers reservations, guest services, housekeeping, and revenue management."
+    },
+    {
+        "course_code":"HM301",
+        "course_title":"Food and Beverage Management",
+        "department":"Hospitality Management",
+        "semester":3,
+        "credits":4,
+        "prerequisites":"HM201",
+        "description":"Covers restaurant operations, bar management, and beverage service."
+    },
+    {
+        "course_code":"HM302",
+        "course_title":"Hospitality Marketing and Revenue Management",
+        "department":"Hospitality Management",
+        "semester":3,
+        "credits":4,
+        "prerequisites":"MGT201",
+        "description":"Covers pricing, distribution channels, and revenue optimization."
+    },
+    {
+        "course_code":"HM401",
+        "course_title":"Tourism and Travel Management",
+        "department":"Hospitality Management",
+        "semester":4,
+        "credits":4,
+        "prerequisites":"HM101",
+        "description":"Covers tour operations, travel agency management, and destination planning."
+    },
+    {
+        "course_code":"HM402",
+        "course_title":"AI in Hospitality",
+        "department":"Hospitality Management",
+        "semester":4,
+        "credits":3,
+        "prerequisites":"CSAI401",
+        "description":"Covers AI chatbots, personalization, dynamic pricing, and guest analytics."
+    },
+    {
+        "course_code":"HM501",
+        "course_title":"Major Project I",
+        "department":"Hospitality Management",
+        "semester":5,
+        "credits":4,
+        "prerequisites":"HM301",
+        "description":"Requires students to plan and execute a hospitality project."
+    },
+    {
+        "course_code":"HM601",
+        "course_title":"Major Project II",
+        "department":"Hospitality Management",
+        "semester":6,
+        "credits":6,
+        "prerequisites":"HM501",
+        "description":"Requires completion and presentation of a hospitality project."
+    },
+    {
+        "course_code":"BT101",
+        "course_title":"Basic Biology for Engineers",
+        "department":"Biotechnology",
+        "semester":1,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers cell biology, genetics, biochemistry, and molecular biology basics."
+    },
+    {
+        "course_code":"BT201",
+        "course_title":"Genetic Engineering",
+        "department":"Biotechnology",
+        "semester":2,
+        "credits":4,
+        "prerequisites":"BT101",
+        "description":"Covers recombinant DNA, gene cloning, CRISPR, and genetic modification."
+    },
+    {
+        "course_code":"BT202",
+        "course_title":"Bioinformatics",
+        "department":"Biotechnology",
+        "semester":2,
+        "credits":4,
+        "prerequisites":"CSAI101",
+        "description":"Covers biological databases, sequence analysis, genomics, and computational biology."
+    },
+    {
+        "course_code":"BT301",
+        "course_title":"Bioprocess Engineering",
+        "department":"Biotechnology",
+        "semester":3,
+        "credits":4,
+        "prerequisites":"BT201",
+        "description":"Covers fermentation, bioreactors, downstream processing, and scale-up."
+    },
+    {
+        "course_code":"BT302",
+        "course_title":"AI in Biotechnology",
+        "department":"Biotechnology",
+        "semester":3,
+        "credits":3,
+        "prerequisites":"CSAI401;BT202",
+        "description":"Covers ML for genomics, drug discovery, and biological data analysis."
+    },
+    {
+        "course_code":"BT401",
+        "course_title":"Synthetic Biology",
+        "department":"Biotechnology",
+        "semester":4,
+        "credits":4,
+        "prerequisites":"BT201",
+        "description":"Covers genetic circuits, metabolic engineering, and synthetic biology applications."
+    },
+    {
+        "course_code":"BT402",
+        "course_title":"Bioinformatics and Computational Biology",
+        "department":"Biotechnology",
+        "semester":4,
+        "credits":4,
+        "prerequisites":"BT202",
+        "description":"Covers sequence alignment, phylogenetics, structural biology, and omics data analysis."
+    },
+    {
+        "course_code":"BT501",
+        "course_title":"Major Project I",
+        "department":"Biotechnology",
+        "semester":5,
+        "credits":4,
+        "prerequisites":"BT301",
+        "description":"Requires students to conduct a biotechnology research project."
+    },
+    {
+        "course_code":"BT601",
+        "course_title":"Major Project II",
+        "department":"Biotechnology",
+        "semester":6,
+        "credits":6,
+        "prerequisites":"BT501",
+        "description":"Requires completion and presentation of a biotechnology project."
+    },
+    {
+        "course_code":"FS101",
+        "course_title":"Introduction to Forensic Science",
+        "department":"Forensic Science",
+        "semester":1,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers crime scene investigation, evidence collection, and forensic analysis basics."
+    },
+    {
+        "course_code":"FS201",
+        "course_title":"Forensic Chemistry",
+        "department":"Forensic Science",
+        "semester":2,
+        "credits":4,
+        "prerequisites":"FS101",
+        "description":"Covers toxicology, drug analysis, arson, and chemical evidence."
+    },
+    {
+        "course_code":"FS202",
+        "course_title":"Digital Forensics",
+        "department":"Forensic Science",
+        "semester":2,
+        "credits":4,
+        "prerequisites":"CSAI310",
+        "description":"Covers digital evidence, disk forensics, network forensics, and cybercrime investigation."
+    },
+    {
+        "course_code":"FS301",
+        "course_title":"Forensic Toxicology",
+        "department":"Forensic Science",
+        "semester":3,
+        "credits":4,
+        "prerequisites":"FS201",
+        "description":"Covers poisons, drugs, alcohol, and toxicological analysis."
+    },
+    {
+        "course_code":"FS302",
+        "course_title":"AI in Forensics",
+        "department":"Forensic Science",
+        "semester":3,
+        "credits":3,
+        "prerequisites":"CSAI401;FS202",
+        "description":"Covers ML for pattern recognition, facial analysis, and forensic data analysis."
+    },
+    {
+        "course_code":"FS401",
+        "course_title":"Cybercrime Investigation",
+        "department":"Forensic Science",
+        "semester":4,
+        "credits":4,
+        "prerequisites":"FS202",
+        "description":"Covers cybercrime law, digital evidence, incident response, and investigation methods."
+    },
+    {
+        "course_code":"FS501",
+        "course_title":"Major Project I",
+        "department":"Forensic Science",
+        "semester":5,
+        "credits":4,
+        "prerequisites":"FS301",
+        "description":"Requires students to conduct a forensic research project."
+    },
+    {
+        "course_code":"FS601",
+        "course_title":"Major Project II",
+        "department":"Forensic Science",
+        "semester":6,
+        "credits":6,
+        "prerequisites":"FS501",
+        "description":"Requires completion and presentation of a forensic project."
+    },
+    {
+        "course_code":"LA101",
+        "course_title":"Introduction to Psychology",
+        "department":"Liberal Arts",
+        "semester":1,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers cognition, perception, learning, personality, and social behaviour."
+    },
+    {
+        "course_code":"LA201",
+        "course_title":"Sociology for Engineers",
+        "department":"Liberal Arts",
+        "semester":2,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers social structures, culture, inequality, and technology-society interaction."
+    },
+    {
+        "course_code":"LA202",
+        "course_title":"Political Science and Public Policy",
+        "department":"Liberal Arts",
+        "semester":2,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers political systems, governance, public policy, and civic engagement."
+    },
+    {
+        "course_code":"LA301",
+        "course_title":"Ethics and Philosophy of Technology",
+        "department":"Liberal Arts",
+        "semester":3,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers ethical theories, technology ethics, AI ethics, and responsible innovation."
+    },
+    {
+        "course_code":"LA302",
+        "course_title":"Science Technology and Society",
+        "department":"Liberal Arts",
+        "semester":3,
+        "credits":4,
+        "prerequisites":null,
+        "description":"Covers interaction between science, technology, and society with case studies."
+    },
+    {
+        "course_code":"LA401",
+        "course_title":"AI and Society",
+        "department":"Liberal Arts",
+        "semester":4,
+        "credits":4,
+        "prerequisites":"CSAI401",
+        "description":"Covers AI impact on labour, privacy, democracy, and social equity."
+    },
+    {
+        "course_code":"LA402",
+        "course_title":"Digital Humanities",
+        "department":"Liberal Arts",
+        "semester":4,
+        "credits":3,
+        "prerequisites":"CSAI401",
+        "description":"Covers computational text analysis, digital archives, and AI in humanities."
+    },
+    {
+        "course_code":"LA501",
+        "course_title":"Major Research Project",
+        "department":"Liberal Arts",
+        "semester":5,
+        "credits":6,
+        "prerequisites":"LA301",
+        "description":"Requires students to conduct interdisciplinary research on technology and society."
+    }
+]
