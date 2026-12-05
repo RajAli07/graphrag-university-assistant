@@ -1,19 +1,19 @@
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.staticfiles import StaticFiles
+from fastapi.responses import FileResponse
 from pydantic import BaseModel
-from typing import Optional, List, Dict, Any
+from typing import Optional
 
 from src.retrieval.hybrid_retriever import HybridGraphRAGRetriever
 from src.graph.traversal import UniversityGraphTraverser
 
 app = FastAPI(
-    title="Galgotias University GraphRAG Knowledge Assistant API",
-    description="Production-grade API for querying academic ordinances, course prerequisites, and faculty directories.",
+    title="Galgotias University GraphRAG Knowledge Assistant",
+    description="Institutional Academic Intelligence Portal for Ordinances, Courses, and Faculty.",
     version="1.0.0"
 )
 
-# Completely neutralize native telemetry attribute to prevent AttributeError
-app.router.on_startup = getattr(app.router, "on_startup", [])
 try:
     setattr(app, "_native_telemetry", type('obj', (object,), {'enabled': lambda: False}))
 except Exception:
@@ -27,6 +27,8 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+app.mount("/static", StaticFiles(directory="frontend/static"), name="static")
+
 retriever = HybridGraphRAGRetriever()
 traverser = UniversityGraphTraverser()
 
@@ -36,13 +38,34 @@ class QueryRequest(BaseModel):
     top_k: Optional[int] = 5
 
 
-@app.get("/")
-def read_root():
+# --- Institutional Web UI Routes ---
+@app.get("/", include_in_schema=False)
+def serve_home():
+    return FileResponse("frontend/templates/index.html")
+
+
+@app.get("/assistant", include_in_schema=False)
+def serve_assistant():
+    return FileResponse("frontend/templates/assistant.html")
+
+
+@app.get("/explorer", include_in_schema=False)
+def serve_explorer():
+    return FileResponse("frontend/templates/explorer.html")
+
+
+@app.get("/faculty", include_in_schema=False)
+def serve_faculty():
+    return FileResponse("frontend/templates/faculty.html")
+
+
+# --- REST API Endpoints ---
+@app.get("/api/v1/health")
+def health_check():
     return {
         "status": "online",
         "system": "Galgotias University GraphRAG Assistant",
-        "author": "Raj Ali",
-        "endpoints": ["/api/v1/query", "/api/v1/course/{course_code}", "/api/v1/faculty"]
+        "author": "Raj Ali"
     }
 
 
@@ -51,8 +74,7 @@ def execute_hybrid_query(req: QueryRequest):
     if not req.query.strip():
         raise HTTPException(status_code=400, detail="Query string cannot be empty.")
     try:
-        result = retriever.retrieve(req.query, top_k=req.top_k)
-        return result
+        return retriever.retrieve(req.query, top_k=req.top_k)
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
 

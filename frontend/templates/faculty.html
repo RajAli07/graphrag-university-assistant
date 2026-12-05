@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#A01C2C">
+  <link rel="icon" href="/static/assets/gu-crest.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/css/institutional.css">
+  <title>Faculty Directory | Galgotias University</title>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="topbar">
+  <div class="topbar-inner">
+    <span>Established under Galgotias University Uttar Pradesh Act No. 14 of 2011</span>
+    <span class="topbar-right">Greater Noida, Uttar Pradesh</span>
+  </div>
+</div>
+<header class="navbar">
+  <div class="nav-container">
+    <a href="/" class="brand-group" aria-label="Galgotias University - Home">
+      <img src="/static/assets/gu-logo.png" alt="Galgotias University" class="brand-logo" onerror="this.onerror=null;this.src='/static/assets/gu-crest.svg';this.classList.add('is-crest')">
+      <span class="brand-divider"></span>
+      <span class="brand-meta">
+        <span class="brand-title">GraphRAG Academic Intelligence Portal</span>
+        <span class="brand-subtitle">School of Computing Science &amp; Engineering (AI)</span>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" onclick="var n=document.getElementById('navLinks');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+    <nav id="navLinks" class="nav-links" aria-label="Primary">
+      <a href="/" class="nav-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        Overview
+      </a>
+      <a href="/assistant" class="nav-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        Policy Assistant
+      </a>
+      <a href="/explorer" class="nav-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+        Course Graph
+      </a>
+      <a href="/faculty" class="nav-link active">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        Faculty Directory
+      </a>
+    </nav>
+  </div>
+</header>
+<section class="page-hero" style="--hero-img: url('/static/assets/library-atrium.png'); --hero-pos: center 62%;">
+  <div class="page-hero-inner">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Overview</a><span>/</span><span>Faculty Directory</span></nav>
+    <h1>University Faculty &amp; Research Directory</h1>
+    <p>Search verified faculty profiles by name, research specialization, or academic department.</p>
+  </div>
+</section>
+
+<main id="main" class="main-wrapper">
+  <div class="card card-elevated overlap" style="margin-bottom:1.25rem;">
+    <label for="facultySearchInput" class="field-label">Search Faculty</label>
+    <div class="search-row" style="max-width:680px;">
+      <input id="facultySearchInput" type="text" class="input-field" value="AI" placeholder="Search by name or specialization (e.g. NLP, Machine Learning, Cybersecurity)" autocomplete="off">
+      <button onclick="searchFaculty()" class="btn-primary">Search Directory</button>
+    </div>
+    <div class="sample-chips">
+      <button class="chip" onclick="quickFilter('AI')">AI</button>
+      <button class="chip" onclick="quickFilter('Machine Learning')">Machine Learning</button>
+      <button class="chip" onclick="quickFilter('NLP')">NLP</button>
+      <button class="chip" onclick="quickFilter('Cybersecurity')">Cybersecurity</button>
+    </div>
+  </div>
+
+  <div id="facultyMeta" class="results-meta" aria-live="polite"></div>
+  <div id="facultyGrid" class="faculty-grid"></div>
+</main>
+<footer class="footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-line">Galgotias University • School of Computing Science &amp; Engineering (AI)</div>
+      <div class="footer-note">Established under Galgotias University Uttar Pradesh Act No. 14 of 2011</div>
+    </div>
+    <div class="footer-line">Engineered by Raj Ali • Hybrid NetworkX + ChromaDB Architecture</div>
+  </div>
+</footer>
+<script>
+function esc(v) {
+  return String(v == null ? '' : v).replace(/[&<>"']/g, function (ch) {
+    return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch];
+  });
+}
+
+function initials(name) {
+  const parts = String(name || '').replace(/^(dr|prof|mr|mrs|ms)\.?\s+/i, '').split(/\s+/).filter(Boolean);
+  return ((parts[0] || '?')[0] + (parts.length > 1 ? parts[parts.length - 1][0] : '')).toUpperCase();
+}
+
+function codeLink(code) {
+  return '<a class="code-chip mono" href="/explorer?code=' + encodeURIComponent(code) + '">' + esc(code) + '</a>';
+}
+
+function quickFilter(term) {
+  document.getElementById('facultySearchInput').value = term;
+  searchFaculty();
+}
+
+async function searchFaculty() {
+  const q = document.getElementById('facultySearchInput').value.trim() || 'Computer';
+  const grid = document.getElementById('facultyGrid');
+  const meta = document.getElementById('facultyMeta');
+  meta.textContent = '';
+  grid.innerHTML = '<div class="card span-all"><div class="skeleton" style="height:20px;width:30%;margin-bottom:.8rem;"></div><p class="muted small">Searching faculty records...</p></div>';
+
+  try {
+    const res = await fetch(`/api/v1/faculty?q=${encodeURIComponent(q)}`);
+    const data = await res.json();
+    if (!data.results || data.results.length === 0) {
+      grid.innerHTML = '<div class="card span-all">No faculty members matched your search term.</div>';
+      return;
+    }
+    meta.innerHTML = `Showing <strong>${data.results.length}</strong> profile(s) for <span class="mono">${esc(q)}</span>`;
+    grid.innerHTML = data.results.map(f => `
+      <article class="faculty-card rise">
+        <div>
+          <div class="between mb">
+            <span class="badge badge-crimson mono">${esc(f.faculty_id)}</span>
+            <span class="badge badge-slate">${esc(f.designation)}</span>
+          </div>
+          <div class="person person-lg">
+            <span class="avatar lg">${esc(initials(f.name))}</span>
+            <div><h3>${esc(f.name)}</h3><div class="muted small">${esc(f.department)}</div></div>
+          </div>
+          <p class="spec"><strong>Specialization:</strong> ${esc(f.specialization)}</p>
+        </div>
+        <div class="faculty-foot">
+          <div class="kv-label">Courses</div>
+          ${(f.teaches_courses && f.teaches_courses.length)
+            ? `<div class="chip-row">${f.teaches_courses.map(codeLink).join('')}</div>`
+            : '<span class="mono small">Research Supervision</span>'}
+        </div>
+      </article>
+    `).join('');
+  } catch (e) {
+    grid.innerHTML = `<div class="alert-error span-all">Error: ${esc(e.message)}</div>`;
+  }
+}
+
+document.getElementById('facultySearchInput').addEventListener('keydown', function (e) {
+  if (e.key === 'Enter') searchFaculty();
+});
+
+window.addEventListener('DOMContentLoaded', searchFaculty);
+</script>
+</body>
+</html>
